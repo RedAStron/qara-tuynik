@@ -20,7 +20,7 @@
  function apply(){
   lang=langs.includes(select.value)?select.value:'en';
   document.documentElement.lang=lang;
-  document.title=`${tr('title')} — ${tr('subtitle')} — QARA TUYNIK`;
+  document.title=`${tr('title')} — ${tr('subtitle')} — QARA QURDIM`;
   document.querySelectorAll('[data-d]').forEach(el=>{const row=copy[el.dataset.d];if(row&&el.textContent!==row[langs.indexOf(lang)])el.textContent=row[langs.indexOf(lang)];});
   document.querySelectorAll('[data-d-label]').forEach(el=>el.setAttribute('aria-label',tr(el.dataset.dLabel)));
   try{localStorage.setItem('qara-language',lang);}catch(_){ }

@@ -1,7 +1,7 @@
 (() => {
  'use strict';
  const langs=['en','nl','kaa-Latn','kaa-Cyrl'],selector=document.getElementById('language'),copy=window.qaraJournal13;
- function apply(){const col=Math.max(0,langs.indexOf(selector.value));document.documentElement.lang=langs[col];document.title=copy.title[col]+' — QARA TUYNIK';document.querySelectorAll('[data-c]').forEach(el=>{const row=copy[el.dataset.c];if(row)el.textContent=row[col];});try{localStorage.setItem('qara-language',langs[col]);}catch{}}
+ function apply(){const col=Math.max(0,langs.indexOf(selector.value));document.documentElement.lang=langs[col];document.title=copy.title[col]+' — QARA QURDIM';document.querySelectorAll('[data-c]').forEach(el=>{const row=copy[el.dataset.c];if(row)el.textContent=row[col];});try{localStorage.setItem('qara-language',langs[col]);}catch{}}
  try{const saved=localStorage.getItem('qara-language');if(langs.includes(saved))selector.value=saved;}catch{}
  selector.addEventListener('change',apply);apply();
  const film=document.getElementById('story-film'),load=document.getElementById('load-music'),host=document.getElementById('music-player');

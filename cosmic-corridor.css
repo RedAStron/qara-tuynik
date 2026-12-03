@@ -1,4 +1,4 @@
-/* QARA TUYNIK — infinite corridor after the Black Hole WebGL */
+/* QARA QURDIM — infinite corridor after the Black Hole WebGL */
 #cosmic-corridor-backdrop{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0;visibility:hidden;transition:opacity 850ms ease,visibility 850ms;overflow:hidden;background:#030405}
 #cosmic-corridor-backdrop::before{content:"";position:absolute;inset:-9% -5%;background:url("cosmic-corridor.webp") center 36% / cover no-repeat;transform:translate3d(0,var(--corridor-shift,0px),0) scale(1.06);will-change:transform}
 #cosmic-corridor-backdrop::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,3,6,.28),rgba(2,3,6,.64) 40%,rgba(2,3,6,.76) 80%,rgba(2,3,6,.92)),linear-gradient(90deg,rgba(0,0,0,.30),transparent 25%,transparent 75%,rgba(0,0,0,.30))}

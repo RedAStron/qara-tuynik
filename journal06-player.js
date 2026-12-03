@@ -62,7 +62,7 @@
     language=texts[selector.value]?selector.value:'en';
     document.querySelectorAll('[data-i18n]').forEach(el=>el.innerHTML=texts[language][Number(el.getAttribute('data-i18n'))]);
     document.documentElement.lang=language;document.documentElement.dir='ltr';
-    document.title=texts[language][62]+' — QARA TUYNIK';
+    document.title=texts[language][62]+' — QARA QURDIM';
     document.querySelector('meta[name="description"]').content=texts[language][1];
     document.querySelectorAll('.image-full img').forEach((img,i)=>img.alt=alts[language][i]);
     films.forEach((f,i)=>{f.video.setAttribute('aria-label',texts[language][[14,37,47,57,58][i]]);update(f);});

@@ -364,5 +364,5 @@
   ]
 };
 const langs=['en','nl','kaa-Latn','kaa-Cyrl'],selector=document.getElementById('language');
-function apply(){const lang=langs.includes(selector.value)?selector.value:'en',i=langs.indexOf(lang);document.documentElement.lang=lang;document.querySelectorAll('[data-w]').forEach(el=>{if(rows[el.dataset.w])el.textContent=rows[el.dataset.w][i];});document.title=rows.title[i]+' — QARA TUYNIK';try{localStorage.setItem('qara-language',lang);}catch{}}
+function apply(){const lang=langs.includes(selector.value)?selector.value:'en',i=langs.indexOf(lang);document.documentElement.lang=lang;document.querySelectorAll('[data-w]').forEach(el=>{if(rows[el.dataset.w])el.textContent=rows[el.dataset.w][i];});document.title=rows.title[i]+' — QARA QURDIM';try{localStorage.setItem('qara-language',lang);}catch{}}
 try{const saved=localStorage.getItem('qara-language');if(langs.includes(saved))selector.value=saved;}catch{}selector.addEventListener('change',apply);apply();})();

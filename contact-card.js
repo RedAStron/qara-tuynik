@@ -2,7 +2,7 @@
   'use strict';
   const languages = window.qaraTranslate ? ['en', 'nl', 'kaa-Latn', 'kaa-Cyrl', 'ru', 'uz'] : ['en', 'nl', 'kaa-Latn', 'kaa-Cyrl'];
   const copy = {
-    kicker: ['QARA TUYNIK / CONTACT', 'QARA TUYNIK / CONTACT', 'QARA TUYNIK / BAYLANÍS', 'QARA TUYNIK / БАЙЛАНЫС'],
+    kicker: ['QARA QURDIM / CONTACT', 'QARA QURDIM / CONTACT', 'QARA QURDIM / BAYLANÍS', 'QARA QURDIM / БАЙЛАНЫС'],
     title: ['Across the distance.', 'Voorbij de afstand.', 'Aralıqlarǵa qaramastan.', 'Аралықларға қарамастан.'],
     description: ['A place for conversations about astronomy, astrophotography, science, and the ideas that connect us.', 'Een plek voor gesprekken over astronomie, astrofotografie, wetenschap en de ideeën die ons verbinden.', 'Astronomiya, astrofotografiya, ilim hám bizdi baylanıstıratuǵın ideyalar haqqında sáwbetlesiw ushın orın.', 'Астрономия, астрофотография, илим ҳәм бизди байланыстыратуғын идеялар ҳаққында сәўбетлесиў ушын орын.'],
     email: ['Email', 'E-mail', 'Xat jazıw', 'Хат жазыў']

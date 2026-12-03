@@ -13,7 +13,7 @@ const videos=[...document.querySelectorAll('video')];
 const tr=key=>rows[key][languages.indexOf(lang)];
 function updateView(){image.src='journal07-assets/'+(view==='inside'?'inside':'windowsill')+'.jpg';image.alt=tr(view==='inside'?'altInside':'altOutside');caption.textContent=tr(view==='inside'?'captionInside':'captionOutside');inside.setAttribute('aria-pressed',String(view==='inside'));outside.setAttribute('aria-pressed',String(view==='outside'));}
 function updatePlay(){loop.textContent=tr(cube.paused?'play':'pause');}
-function apply(){document.documentElement.lang=lang;document.title=tr('title')+' — QARA TUYNIK';document.querySelector('meta[name="description"]').content=tr('description');document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t));document.querySelectorAll('[data-alt]').forEach(el=>el.alt=tr(el.dataset.alt));updateView();updatePlay();}
+function apply(){document.documentElement.lang=lang;document.title=tr('title')+' — QARA QURDIM';document.querySelector('meta[name="description"]').content=tr('description');document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t));document.querySelectorAll('[data-alt]').forEach(el=>el.alt=tr(el.dataset.alt));updateView();updatePlay();}
 selector.addEventListener('change',()=>{lang=languages.includes(selector.value)?selector.value:'en';try{localStorage.setItem('qara-language',lang);}catch{}apply();});
 inside.addEventListener('click',()=>{view='inside';updateView();});outside.addEventListener('click',()=>{view='outside';updateView();});
 loop.addEventListener('click',()=>{if(cube.paused)cube.play().catch(updatePlay);else cube.pause();});

@@ -1,4 +1,4 @@
-/* QARA TUYNIK — draft Karakalpak translations. No external services.
+/* QARA QURDIM — draft Karakalpak translations. No external services.
    Edit the English → Latin dictionary below; Cyrillic is derived consistently.
    Standard language tags: en, kaa-Latn, kaa-Cyrl (not QAA).
    Native video-player controls follow the visitor's browser language. */
@@ -12,22 +12,22 @@
     "I remember watching rocket trails stretch across the sky—flights from Baikonur leaving beautiful traces near the horizon. Seeing them made space feel closer, like somewhere people could actually go.": "Aspanda sozılǵan raketa izlerin kórgenim ele yadımda — Bayqońırdan ushqan raketalar gorizontqa jaqın jerde sulıw izler qaldıratuǵın edi. Olardı kórgende kosmos jaqınıraq, adamlar barıwı múmkin bolǵan orınday seziletuǵın edi.",
     "Some of my clearest memories are of returning home late at night after visiting relatives. Above us, the stars shone brightly, and the Milky Way stretched across the sky. I would look up and wonder how far it went, and what might be waiting out there.": "Eń anıq este qalǵan esteliklerimniń biri — tuwısqanlardıń úyinen kesh túnde úyge qaytqan waqıtlarım. Tóbemizde juldızlar jarqırap, Qus jolı aspan boylap sozılıp turatuǵın edi. Joqarıǵa qarap, onıń qanshelli alısqa sozılǵanın hám ol jaqta neler bar ekenin oylaytuǵın edim.",
     "Today, living in the Netherlands, I explore that same sky through a telescope and a camera. Learning to photograph nebulae and galaxies has given my childhood curiosity a new direction.": "Búgin Niderlandiyada jasap, sol aspandı teleskop hám kamera arqalı izertleymen. Tumanlıqlar hám galaktikalardı súwretke túsiriwdi úyreniw balalıq qızıǵıwshılıǵıma jańa baǵdar berdi.",
-    "QARA TUYNIK is where I share that journey—from the skies I remember over Karakalpakstan to the light I collect from my garden today.": "QARA TUYNIK — Qaraqalpaqstan ústindegi esimde qalǵan aspannan búgin baǵımda jıynaytuǵın jaqtılıqqa shekemgi sayaxatım menen bólisetuǵın ornım.",
+    "QARA QURDIM is where I share that journey—from the skies I remember over Karakalpakstan to the light I collect from my garden today.": "QARA QURDIM — Qaraqalpaqstan ústindegi esimde qalǵan aspannan búgin baǵımda jıynaytuǵın jaqtılıqqa shekemgi sayaxatım menen bólisetuǵın ornım.",
 
     'Photographs': 'Súwretler',
     'Films': 'Filmler',
     'About me': 'Men haqqında',
-    'Qara Tuynik home': 'Qara Túynik — bas bet',
+    'Qara Qurdım home': 'Qara Qurdım — bas bet',
     'Main navigation': 'Tiykarǵı menyu',
-    'Interactive black hole': 'Interaktiv qara túynik',
-    'Animated artistic black hole with a flowing golden accretion disk and star field': 'Altın reńli akkreciya diski hám juldızlar menen súwretlengen hárekettegi qara túynik',
+    'Interactive black hole': 'Interaktiv qara qurdım',
+    'Animated artistic black hole with a flowing golden accretion disk and star field': 'Altın reńli akkreciya diski hám juldızlar menen súwretlengen hárekettegi qara qurdım',
     'Beyond the visible': 'Kózge kórinetuǵın álemnen arı',
-    'Explore the black hole': 'Qara túynikti izertlew',
+    'Explore the black hole': 'Qara qurdımdı izertlew',
     'Exit exploration': 'Izertlewden shıǵıw',
     'The edge of light': 'Jaqtılıqtıń shegarası',
     'A journey into the darkness': 'Qarańǵılıqqa sayaxat —',
     'that shapes the universe.': 'álemge pishin beretuǵın keńislikke.',
-    '01 / BLACK HOLE': '01 / QARA TÚYNIK',
+    '01 / BLACK HOLE': '01 / QARA QURDIM',
     'AN ARTISTIC EXPLORATION': 'KÓRKEM IZERTLEW',
     'Viewing angle': 'Kóriw múyeshi',
     'Zoom': 'Jaqınlastırıw',
@@ -78,7 +78,7 @@
     'Behind the telescope': 'Teleskop artında',
     "I'm Islam Urazov.": 'Men — Islam Urazov.',
     "I'm from Nukus, (Karakalpakstan) Uzbekistan, and live in the Netherlands. This is where I share my astrophotography and my curiosity about the universe.": 'Men Ózbekstan Respublikasınıń Qaraqalpaqstan aymaǵındaǵı Nókis qalasınanman, házir Niderlandiyada jasayman. Bul jerde astrofotosúwretlerim hám álemge bolǵan qızıǵıwshılıǵım menen bólisemen.',
-    'QARA TUYNIK brings those interests together: photographs of the night sky, films made from my images, and an exploration of black holes.': 'QARA TUYNIK bul qızıǵıwshılıqlardı birlestiredi: túngi aspan súwretleri, súwretlerimnen jaratılǵan filmler hám qara túyniklerdi izertlew.',
+    'QARA QURDIM brings those interests together: photographs of the night sky, films made from my images, and an exploration of black holes.': 'QARA QURDIM bul qızıǵıwshılıqlardı birlestiredi: túngi aspan súwretleri, súwretlerimnen jaratılǵan filmler hám qara qurdımlardı izertlew.',
     'From a telescope in the garden to distant clouds of light.': 'Baǵdaǵı teleskoptan alıstaǵı jaqtılıq bultlarına shekem.',
     'Islam beside his telescope in the garden': 'Islam baǵdaǵı teleskobınıń janında',
     'Islam and his telescope beneath the night sky': 'Islam hám onıń teleskobı túngi aspan astında',
@@ -88,16 +88,16 @@
     'A window into the unknown': 'Belgisiz álemge ashılǵan ayna',
     'Darkness at the centre.': 'Orayında qarańǵılıq.',
     'Light all around.': 'Átirapında jaqtılıq.',
-    'A black hole gives off no light from within its event horizon. What we can see is its influence: matter heating as it spirals inward, and light taking curved paths through the space around it.': 'Qara túyniktiń waqıyalar gorizontı ishinen jaqtılıq shıǵa almaydı. Biz onıń tásirin kóremiz: ishke spiral boylap túsip atırǵan materiya qızadı, al jaqtılıq onıń átirapındaǵı keńislikte iyilgen jol menen ótedi.',
+    'A black hole gives off no light from within its event horizon. What we can see is its influence: matter heating as it spirals inward, and light taking curved paths through the space around it.': 'Qara qurdımnıń waqıyalar gorizontı ishinen jaqtılıq shıǵa almaydı. Biz onıń tásirin kóremiz: ishke spiral boylap túsip atırǵan materiya qızadı, al jaqtılıq onıń átirapındaǵı keńislikte iyilgen jol menen ótedi.',
     '01 — THE BOUNDARY': '01 — SHEGARA',
     'Event horizon': 'Waqıyalar gorizontı',
     'The boundary beyond which light cannot escape. The apparent dark shadow is larger than the horizon itself.': 'Bul shegaradan ótkende jaqtılıq sırtqa shıǵa almaydı. Kórinetuǵın qara saya gorizonttıń ózinen úlkenirek.',
     '02 — THE GLOW': '02 — JARQIRAW',
     'Accretion disk': 'Akkreciya diski',
-    'Gas orbiting a black hole can become intensely hot. The luminous disk reveals matter in motion around an otherwise invisible object.': 'Qara túynik átirapında aylanǵan gaz júdá qızıwı múmkin. Jarqıraǵan disk kórinbeytuǵın obiekt átirapındaǵı materiyanıń háreketin kórsetedi.',
+    'Gas orbiting a black hole can become intensely hot. The luminous disk reveals matter in motion around an otherwise invisible object.': 'Qara qurdım átirapında aylanǵan gaz júdá qızıwı múmkin. Jarqıraǵan disk kórinbeytuǵın obiekt átirapındaǵı materiyanıń háreketin kórsetedi.',
     '03 — THE DISTORTION': '03 — IYILIW',
     'Gravitational lensing': 'Gravitaciyalıq linzalanıw',
-    'Gravity bends the paths of light. Parts of the far side of a disk can appear above and below the black hole.': 'Gravitaciya jaqtılıqtıń jolın iyedi. Disktiń arǵı tárepindegi bólimleri qara túyniktiń ústinde hám astında kóriniwi múmkin.',
+    'Gravity bends the paths of light. Parts of the far side of a disk can appear above and below the black hole.': 'Gravitaciya jaqtılıqtıń jolın iyedi. Disktiń arǵı tárepindegi bólimleri qara qurdımnıń ústinde hám astında kóriniwi múmkin.',
     'Approximate ray tracing · Artistic colour and sound': 'Nur jolların shamalap esaplaw · Kórkem reń hám dawıs',
     'Close': 'Jabıw',
     'Previous': 'Aldınǵı',
@@ -118,15 +118,15 @@
     'Your browser cannot play this video.': 'Brauzerińiz bul videonı oynata almaydı.',
     'Download the collection': 'Toplamdı júklep alıw',
     'Download the Heart Nebula video': 'Júrek tumanlıǵı videosın júklep alıw',
-    'QARA TUYNIK — Beyond the visible': 'QARA TUYNIK — Kózge kórinetuǵın álemnen arı',
-    'Qara Tuynik — astrophotography, films and an interactive black hole by Islam Urazov.': 'Qara Túynik — Islam Urazovtıń astrofotosúwretleri, filmleri hám interaktiv qara túynik.'
+    'QARA QURDIM — Beyond the visible': 'QARA QURDIM — Kózge kórinetuǵın álemnen arı',
+    'Qara Qurdım — astrophotography, films and an interactive black hole by Islam Urazov.': 'Qara Qurdım — Islam Urazovtıń astrofotosúwretleri, filmleri hám interaktiv qara qurdım.'
   };
   // Script conversion, not a second machine translation. Proper names and paths
   // that should keep their spelling are protected before conversion.
   function cyrillic(text) {
     const map = {a:'а',á:'ә',b:'б',d:'д',e:'е',f:'ф',g:'г',ǵ:'ғ',h:'ҳ',x:'х',ı:'ы',i:'и',j:'ж',k:'к',q:'қ',l:'л',m:'м',n:'н',ń:'ң',o:'о',ó:'ө',p:'п',r:'р',s:'с',t:'т',u:'у',ú:'ү',v:'в',w:'ў',y:'й',z:'з',c:'ц'};
-    return text.split(/(WebGL|QARA TUYNIK|I\. Urazov|index\.html|assets\/[a-z.-]+\.mp4|assets)/g).map(part => {
-      if (/^(WebGL|QARA TUYNIK|I\. Urazov|index\.html|assets(?:\/.*)?)$/.test(part)) return part;
+    return text.split(/(WebGL|QARA QURDIM|I\. Urazov|index\.html|assets\/[a-z.-]+\.mp4|assets)/g).map(part => {
+      if (/^(WebGL|QARA QURDIM|I\. Urazov|index\.html|assets(?:\/.*)?)$/.test(part)) return part;
       return part.replace(/sh|ch|ya|[a-záǵıńóú]/gi, ch => {
         const lower=ch.toLowerCase();
         const result=lower==='sh'?'ш':lower==='ch'?'ч':lower==='ya'?'я':map[lower]||ch;
@@ -191,8 +191,8 @@
         if(value!==translated) el.setAttribute(attr,translated);
       }
     });
-    document.title=translate('QARA TUYNIK — Beyond the visible');
-    document.querySelector('meta[name="description"]').content=translate('Qara Tuynik — astrophotography, films and an interactive black hole by Islam Urazov.');
+    document.title=translate('QARA QURDIM — Beyond the visible');
+    document.querySelector('meta[name="description"]').content=translate('Qara Qurdım — astrophotography, films and an interactive black hole by Islam Urazov.');
     observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','alt']});
   }
   const observer=new MutationObserver(apply);

@@ -1,4 +1,4 @@
-/* QARA TUYNIK — progressive motion enhancements */
+/* QARA QURDIM — progressive motion enhancements */
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 @media (prefers-reduced-motion: no-preference) {
   .qt-reveal { opacity: 0; transform: translate3d(0, 32px, 0); filter: blur(5px); transition: opacity 850ms cubic-bezier(.2,.75,.25,1), transform 850ms cubic-bezier(.2,.75,.25,1), filter 850ms ease; transition-delay: var(--qt-delay, 0ms); }

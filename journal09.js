@@ -7,7 +7,7 @@
   document.documentElement.lang=lang;selector.value=lang;
   document.querySelectorAll('[data-story]').forEach(el=>{el.innerHTML=copy[el.dataset.story];});
   document.querySelectorAll('[data-alt]').forEach(el=>{el.alt=copy[el.dataset.alt].replace(/<br>/g,' ').replace(/<[^>]+>/g,'');});
-  document.title=copy.title.replace(/<br>/g,' ')+' — QARA TUYNIK';
+  document.title=copy.title.replace(/<br>/g,' ')+' — QARA QURDIM';
   try{localStorage.setItem('qara-language',lang);}catch(_){}
  }
  let lang='en';try{lang=localStorage.getItem('qara-language')||'en';}catch(_){}

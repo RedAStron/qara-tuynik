@@ -30,7 +30,7 @@
     language = languages.includes(select.value) ? select.value : 'en';
     const col = languages.indexOf(language);
     document.documentElement.lang = language;
-    document.title = `${text('title')} — Journal 0 — QARA TUYNIK`;
+    document.title = `${text('title')} — Journal 0 — QARA QURDIM`;
     document.querySelectorAll('[data-zero]').forEach(el => {
       const key = el.dataset.zero;
       if (copy[key] && el.textContent !== copy[key][col]) el.textContent = copy[key][col];

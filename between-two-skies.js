@@ -15,7 +15,7 @@
   function translate(){
     const selected=document.getElementById('site-language')?.value||document.documentElement.lang;
     const lang=copies[selected]?selected:'en';copy=copies[lang];article.lang=lang;
-    const values={kicker:'QARA TUYNIK / '+copy[0],duration:'02:25 / '+copy[1],title:copy[2],byline:copy[3],intro:copy[4],reflection:copy[5],credit:copy[6]+': Teddy Voxhall — Moonlight (Original Eivissa Mix)',open:copy[7],unsupported:copy[8]};
+    const values={kicker:'QARA QURDIM / '+copy[0],duration:'02:25 / '+copy[1],title:copy[2],byline:copy[3],intro:copy[4],reflection:copy[5],credit:copy[6]+': Teddy Voxhall — Moonlight (Original Eivissa Mix)',open:copy[7],unsupported:copy[8]};
     article.querySelectorAll('[data-bts]').forEach(el=>{const value=values[el.dataset.bts];if(value!==undefined&&el.textContent!==value)el.textContent=value;});
     film.setAttribute('aria-label',copy[2]+' — '+copy[3]);
     if(!status.hidden)status.textContent=copy[9];

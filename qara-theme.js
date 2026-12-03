@@ -1,4 +1,4 @@
-/* QARA TUYNIK appearance. No media processing, network calls or observers. */
+/* QARA QURDIM appearance. No media processing, network calls or observers. */
 (()=>{'use strict';
 const root=document.documentElement,key='qara-theme';
 // Refresh the shared stylesheet without editing every journal HTML file.

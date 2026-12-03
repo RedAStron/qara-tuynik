@@ -16,7 +16,7 @@
     select.value = lang;
     document.querySelectorAll('[data-f]').forEach(el => { el.innerHTML = words[el.dataset.f]; });
     document.querySelectorAll('[data-alt]').forEach(el => { el.alt = words[el.dataset.alt]; });
-    document.title = words.title1 + ' ' + words.title2 + ' — QARA TUYNIK';
+    document.title = words.title1 + ' ' + words.title2 + ' — QARA QURDIM';
     document.querySelectorAll('[data-step]').forEach(el => { el.setAttribute('aria-label', words['chapter' + el.dataset.step]); });
     try { localStorage.setItem('qara-language', lang); } catch (_) {}
     motionLabel();

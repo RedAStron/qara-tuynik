@@ -1,4 +1,4 @@
-/* QARA TUYNIK — no external libraries, mobile friendly */
+/* QARA QURDIM — no external libraries, mobile friendly */
 (() => {
   'use strict';
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;

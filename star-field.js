@@ -49,7 +49,7 @@
   $('motion').setAttribute('aria-pressed',String(motionPaused||reduce.matches));$('motion').disabled=reduce.matches;
  }
  function translate(){
-  document.documentElement.lang=language;$('language').value=language;document.title=text('title')+' — QARA TUYNIK';
+  document.documentElement.lang=language;$('language').value=language;document.title=text('title')+' — QARA QURDIM';
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=text(el.dataset.t));
   if(selected>=0)heading();
   $('lens-canvas').setAttribute('aria-label',text('lens'));

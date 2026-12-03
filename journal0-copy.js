@@ -44,20 +44,20 @@ window.JOURNAL_ZERO_COPY = {
   "art": [
     "Conceptual visualization — not an observational representation of a white hole.",
     "Conceptuele verbeelding — geen waarneming van een wit gat.",
-    "Konceptual súwret — aq túyniktiń baqlaw arqalı alınǵan kórinisi emes.",
-    "Концептуал сүўрет — ақ түйниктиң бақлаў арқалы алынған көриниси емес."
+    "Konceptual súwret — aq qurdımnıń baqlaw arqalı alınǵan kórinisi emes.",
+    "Концептуал сүўрет — ақ қурдымның бақлаў арқалы алынған көриниси емес."
   ],
   "b1": [
     "And this is where black holes become interesting.",
     "En hier worden zwarte gaten interessant.",
-    "Mine, usı jerde qara túynikler qızıǵıwshılıq oyatadı.",
-    "Мине, усы жерде қара түйниклер қызығыўшылық оятады."
+    "Mine, usı jerde qara qurdımlar qızıǵıwshılıq oyatadı.",
+    "Мине, усы жерде қара қурдымлар қызығыўшылық оятады."
   ],
   "b2": [
     "A black hole is a region of spacetime from which light cannot escape. According to classical general relativity, continued collapse can lead toward a singularity, where the mathematical description reaches its limits.",
     "Een zwart gat is een gebied in de ruimtetijd waaruit licht niet kan ontsnappen. Volgens de klassieke algemene relativiteitstheorie kan aanhoudende instorting leiden tot een singulariteit, waar de wiskundige beschrijving haar grenzen bereikt.",
-    "Qara túynik — jaqtılıq shıǵıp kete almaytuǵın keńislik-waqıt aymaǵı. Klassikalıq ulıwma salıstırmalılıq teoriyasına kóre, dawamlı qısılıw singulyarlıqqa alıp keliwi múmkin. Bul jerde matematikalıq sıpatlama óz shegarasına jetedi.",
-    "Қара түйник — жақтылық шығып кете алмайтуғын кеңислик-ўақыт аймағы. Классикалық улыўма салыстырмалылық теориясына көре, даўамлы қысылыў сингулярлыққа алып келиўи мүмкин. Бул жерде математикалық сыпатлама өз шегарасына жетеди."
+    "Qara qurdım — jaqtılıq shıǵıp kete almaytuǵın keńislik-waqıt aymaǵı. Klassikalıq ulıwma salıstırmalılıq teoriyasına kóre, dawamlı qısılıw singulyarlıqqa alıp keliwi múmkin. Bul jerde matematikalıq sıpatlama óz shegarasına jetedi.",
+    "Қара қурдым — жақтылық шығып кете алмайтуғын кеңислик-ўақыт аймағы. Классикалық улыўма салыстырмалылық теориясына көре, даўамлы қысылыў сингулярлыққа алып келиўи мүмкин. Бул жерде математикалық сыпатлама өз шегарасына жетеди."
   ],
   "b3": [
     "We don’t know what actually happens under those extreme conditions. A complete theory of quantum gravity may be needed to understand them.",
@@ -80,8 +80,8 @@ window.JOURNAL_ZERO_COPY = {
   "b6": [
     "There are also theoretical models involving white holes—hypothetical regions of spacetime from which matter and light can emerge but cannot enter.",
     "Er zijn ook theoretische modellen met witte gaten: hypothetische gebieden in de ruimtetijd waaruit materie en licht kunnen komen, maar die ze niet kunnen binnengaan.",
-    "Aq túyniklerdi qamtıytuǵın teoriyalıq modeller de bar. Bular — materiya hám jaqtılıq shıǵa alatuǵın, biraq ishine kire almaytuǵın keńislik-waqıttıń boljamlı aymaqları.",
-    "Ақ түйниклерди қамтыйтуғын теориялық моделлер де бар. Булар — материя ҳәм жақтылық шыға алатуғын, бирақ ишине кире алмайтуғын кеңислик-ўақыттың болжамлы аймақлары."
+    "Aq qurdımlardı qamtıytuǵın teoriyalıq modeller de bar. Bular — materiya hám jaqtılıq shıǵa alatuǵın, biraq ishine kire almaytuǵın keńislik-waqıttıń boljamlı aymaqları.",
+    "Ақ қурдымларды қамтыйтуғын теориялық моделлер де бар. Булар — материя ҳәм жақтылық шыға алатуғын, бирақ ишине кире алмайтуғын кеңислик-ўақыттың болжамлы аймақлары."
   ],
   "b7": [
     "Could any of these ideas be connected?",
@@ -92,8 +92,8 @@ window.JOURNAL_ZERO_COPY = {
   "b8": [
     "Possibly. But we have no observational evidence that black holes produce white holes, or that our universe was born inside a black hole.",
     "Misschien. Maar er is geen waarnemingsbewijs dat zwarte gaten witte gaten voortbrengen, of dat ons heelal binnen een zwart gat is geboren.",
-    "Múmkin. Biraq qara túynikler aq túyniklerdi payda etetuǵının yaki álemimiz qara túyniktiń ishinde tuwılǵanın kórsetetuǵın baqlaw dálilleri joq.",
-    "Мүмкин. Бирақ қара түйниклер ақ түйниклерди пайда ететуғынын яки әлемимиз қара түйниктиң ишинде туўылғанын көрсететуғын бақлаў дәлиллери жоқ."
+    "Múmkin. Biraq qara qurdımlar aq qurdımlardı payda etetuǵının yaki álemimiz qara qurdımnıń ishinde tuwılǵanın kórsetetuǵın baqlaw dálilleri joq.",
+    "Мүмкин. Бирақ қара қурдымлар ақ қурдымларды пайда ететуғынын яки әлемимиз қара қурдымның ишинде туўылғанын көрсететуғын бақлаў дәлиллери жоқ."
   ],
   "b9": [
     "These remain speculative proposals, not established cosmology.",
@@ -150,16 +150,16 @@ window.JOURNAL_ZERO_COPY = {
     "Қысылыў"
   ],
   "credit": [
-    "QARA TUYNIK — Exploring the boundary between what we know and what we can imagine.",
-    "QARA TUYNIK — Op de grens tussen wat we weten en wat we ons kunnen voorstellen.",
-    "QARA TUYNIK — Bilgenimiz benen qıyal ete alatuǵınımız arasındaǵı shegaranı izertlew.",
-    "QARA TUYNIK — Билгенимиз бенен қыял ете алатуғынымыз арасындағы шегараны изертлеў."
+    "QARA QURDIM — Exploring the boundary between what we know and what we can imagine.",
+    "QARA QURDIM — Op de grens tussen wat we weten en wat we ons kunnen voorstellen.",
+    "QARA QURDIM — Bilgenimiz benen qıyal ete alatuǵınımız arasındaǵı shegaranı izertlew.",
+    "QARA QURDIM — Билгенимиз бенен қыял ете алатуғынымыз арасындағы шегараны изертлеў."
   ],
   "disclaimer": [
     "Artistic analogy, not a simulation. The slider does not represent measured time, a proven transition, or a route through a black hole.",
     "Artistieke analogie, geen simulatie. De schuifregelaar toont geen gemeten tijd, bewezen overgang of route door een zwart gat.",
-    "Bul — kórkem uqsatıw, fizikalıq simulyaciya emes. Jıljıtqısh ólshengen waqıttı, dálillengen ótiwdi yaki qara túynik arqalı joldı kórsetpeydi.",
-    "Бул — көркем уқсатыў, физикалық симуляция емес. Жылжытқыш өлшенген ўақытты, дәлилленген өтиўди яки қара түйник арқалы жолды көрсетпейди."
+    "Bul — kórkem uqsatıw, fizikalıq simulyaciya emes. Jıljıtqısh ólshengen waqıttı, dálillengen ótiwdi yaki qara qurdım arqalı joldı kórsetpeydi.",
+    "Бул — көркем уқсатыў, физикалық симуляция емес. Жылжытқыш өлшенген ўақытты, дәлилленген өтиўди яки қара қурдым арқалы жолды көрсетпейди."
   ],
   "emergence": [
     "Emergence",
@@ -248,8 +248,8 @@ window.JOURNAL_ZERO_COPY = {
   "s1": [
     "Established: black holes and the hot, expanding early universe are strongly supported by observations. A classical singularity indicates a limit of the theory, not an observed gateway.",
     "Gevestigd: zwarte gaten en een heet, uitdijend vroeg heelal worden sterk ondersteund door waarnemingen. Een klassieke singulariteit wijst op een grens van de theorie, niet op een waargenomen doorgang.",
-    "Tastıyıqlanǵan: qara túynikler hám dáslepki ıssı, keńeyiwshi álem baqlawlar menen kúshli tastıyıqlanǵan. Klassikalıq singulyarlıq baqlanǵan qaqpanı emes, teoriyanıń shegarasın kórsetedi.",
-    "Тастыйықланған: қара түйниклер ҳәм дәслепки ыссы, кеңейиўши әлем бақлаўлар менен күшли тастыйықланған. Классикалық сингулярлық бақланған қақпаны емес, теорияның шегарасын көрсетеди."
+    "Tastıyıqlanǵan: qara qurdımlar hám dáslepki ıssı, keńeyiwshi álem baqlawlar menen kúshli tastıyıqlanǵan. Klassikalıq singulyarlıq baqlanǵan qaqpanı emes, teoriyanıń shegarasın kórsetedi.",
+    "Тастыйықланған: қара қурдымлар ҳәм дәслепки ыссы, кеңейиўши әлем бақлаўлар менен күшли тастыйықланған. Классикалық сингулярлық бақланған қақпаны емес, теорияның шегарасын көрсетеди."
   ],
   "s2": [
     "Loop Quantum Cosmology: quantum-geometric effects replace the classical big-bang singularity with a bounce in important classes of models. This is a theoretical result, not a confirmed account of our universe’s origin.",
@@ -260,8 +260,8 @@ window.JOURNAL_ZERO_COPY = {
   "s3": [
     "Black-hole-to-white-hole transitions: Haggard and Rovelli explore a quantum transition scenario. Its assumptions and predictions remain subjects of research. A white-hole transition, a cosmological bounce, and a baby universe are not the same hypothesis.",
     "Overgangen van zwarte naar witte gaten: Haggard en Rovelli onderzoeken een scenario voor een kwantumovergang. De aannames en voorspellingen blijven onderwerp van onderzoek. Een overgang naar een wit gat, een kosmologische terugvering en een babyheelal zijn niet dezelfde hypothese.",
-    "Qara túynikten aq túynikke ótiw: Haggard hám Rovelli kvant ótiwi scenariyin izertleydi. Onıń boljamları hám boljawları ele izertlenbekte. Aq túynikke ótiw, kosmologiyalıq qayta serpiliw hám jańa álemniń tuwılıwı birdey gipoteza emes.",
-    "Қара түйниктен ақ түйникке өтиў: Ҳаггард ҳәм Ровелли квант өтиўи сценарийин изертлейди. Оның болжамлары ҳәм болжаўлары еле изертленбекте. Ақ түйникке өтиў, космологиялық қайта серпилиў ҳәм жаңа әлемниң туўылыўы бирдей гипотеза емес."
+    "Qara qurdımnan aq qurdımǵa ótiw: Haggard hám Rovelli kvant ótiwi scenariyin izertleydi. Onıń boljamları hám boljawları ele izertlenbekte. Aq qurdımǵa ótiw, kosmologiyalıq qayta serpiliw hám jańa álemniń tuwılıwı birdey gipoteza emes.",
+    "Қара қурдымнан ақ қурдымға өтиў: Ҳаггард ҳәм Ровелли квант өтиўи сценарийин изертлейди. Оның болжамлары ҳәм болжаўлары еле изертленбекте. Ақ қурдымға өтиў, космологиялық қайта серпилиў ҳәм жаңа әлемниң туўылыўы бирдей гипотеза емес."
   ],
   "s4": [
     "The hot Big Bang describes an early hot, dense phase and subsequent expansion. It does not, by itself, settle whether there was an absolute first moment. This essay uses open questions as a starting point for imagination, not as evidence.",

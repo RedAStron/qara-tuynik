@@ -6,7 +6,7 @@
  function apply(){
   const lang=langs.includes(selector.value)?selector.value:'en',col=langs.indexOf(lang);
   document.documentElement.lang=lang;
-  document.title=copy.title[col]+' — QARA TUYNIK';
+  document.title=copy.title[col]+' — QARA QURDIM';
   document.querySelectorAll('[data-watcher]').forEach(el=>{const row=copy[el.dataset.watcher];if(row&&el.textContent!==row[col])el.textContent=row[col];});
   const alts={en:['M92 in a wide star field','A closer view of the dense stars of M92'],nl:['M92 in een wijd sterrenveld','Een dichterbij beeld van de sterren in M92'],'kaa-Latn':['Keń juldızlar maydanındaǵı M92','M92 juldızlarınıń jaqınnan kórinisi'],'kaa-Cyrl':['Кең жулдызлар майданындағы M92','M92 жулдызларының жақыннан көриниси']};
   document.querySelectorAll('[data-view-image]').forEach((el,i)=>el.alt=alts[lang][i]);

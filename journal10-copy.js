@@ -32,8 +32,8 @@ window.DIGIRMAN_COPY = {
   "illustration": [
     "An imagined millstone and an artistic black-hole disk. Not a historical reconstruction or a physical simulation.",
     "Een denkbeeldige molensteen en een artistieke schijf rond een zwart gat. Geen historische reconstructie of natuurkundige simulatie.",
-    "Qıyalıy digirman tası hám qara túynik átirapındaǵı kórkem disk. Bul tariyxıy qayta tiklew yaki fizikalıq simulyaciya emes.",
-    "Қыялый дигирман тасы ҳәм қара түйник әтирапындағы көркем диск. Бул тарийхый қайта тиклеў яки физикалық симуляция емес."
+    "Qıyalıy digirman tası hám qara qurdım átirapındaǵı kórkem disk. Bul tariyxıy qayta tiklew yaki fizikalıq simulyaciya emes.",
+    "Қыялый дигирман тасы ҳәм қара қурдым әтирапындағы көркем диск. Бул тарийхый қайта тиклеў яки физикалық симуляция емес."
   ],
   "turn": [
     "Turn the mill",
@@ -146,14 +146,14 @@ window.DIGIRMAN_COPY = {
   "p21": [
     "Far from the mill, matter moves around another dark centre. Gas can orbit a black hole in a disk, growing hot enough to shine intensely before some of it falls inward.",
     "Ver van de molen beweegt materie rond een ander donker middelpunt. Gas kan in een schijf rond een zwart gat draaien en zo heet worden dat het fel straalt, voordat een deel ervan naar binnen valt.",
-    "Digirmannan uzaqta materiya basqa bir qarańǵı oray átirapında háreket etedi. Gaz qara túynik átirapında disk bolıp aylanıp, bir bólegi ishke túspesten aldın kúshli nur shashatuǵınday qızıwı múmkin.",
-    "Дигирманнан узақта материя басқа бир қараңғы орай әтирапында ҳәрекет етеди. Газ қара түйник әтирапында диск болып айланып, бир бөлеги ишке түспестен алдын күшли нур шашатуғындай қызыўы мүмкин."
+    "Digirmannan uzaqta materiya basqa bir qarańǵı oray átirapında háreket etedi. Gaz qara qurdım átirapında disk bolıp aylanıp, bir bólegi ishke túspesten aldın kúshli nur shashatuǵınday qızıwı múmkin.",
+    "Дигирманнан узақта материя басқа бир қараңғы орай әтирапында ҳәрекет етеди. Газ қара қурдым әтирапында диск болып айланып, бир бөлеги ишке түспестен алдын күшли нур шашатуғындай қызыўы мүмкин."
   ],
   "p22": [
     "That light comes from outside the event horizon—not from a lamp hidden inside the black hole. Beyond the horizon, light cannot return to distant observers.",
     "Dat licht komt van buiten de waarnemingshorizon, niet van een lamp die binnen het zwarte gat verborgen zit. Van binnen die horizon kan licht niet terugkeren naar verre waarnemers.",
-    "Ol jaqtılıq qara túyniktiń ishindegi jasırın shıraqtan emes, waqıyalar gorizontınıń sırtınan keledi. Gorizonttıń ishinen jaqtılıq uzaqtaǵı baqlawshılarǵa qayta almaydı.",
-    "Ол жақтылық қара түйниктиң ишиндеги жасырын шырақтан емес, ўақыялар горизонтының сыртынан келеди. Горизонттың ишинен жақтылық узақтағы бақлаўшыларға қайта алмайды."
+    "Ol jaqtılıq qara qurdımnıń ishindegi jasırın shıraqtan emes, waqıyalar gorizontınıń sırtınan keledi. Gorizonttıń ishinen jaqtılıq uzaqtaǵı baqlawshılarǵa qayta almaydı.",
+    "Ол жақтылық қара қурдымның ишиндеги жасырын шырақтан емес, ўақыялар горизонтының сыртынан келеди. Горизонттың ишинен жақтылық узақтағы бақлаўшыларға қайта алмайды."
   ],
   "p23": [
     "There are no millstones there. No grain, no flour. Only a resemblance that lets the imagination cross an enormous distance: a circle, a centre, matter in motion.",
@@ -218,14 +218,14 @@ window.DIGIRMAN_COPY = {
   "note": [
     "Digirman is used here in the sense of a grain mill, following the author’s Karakalpak reference. Stone mills are found in many cultures. The drawing is a simplified illustration, not an identified historical object. The cosmic mill is a metaphor: it does not suggest that black holes grind matter into new universes.",
     "Digirman wordt hier gebruikt in de betekenis van een graanmolen, vanuit de Karakalpakse verwijzing van de auteur. Stenen molens komen in veel culturen voor. De tekening is een vereenvoudigde illustratie, geen geïdentificeerd historisch object. De kosmische molen is een metafoor: hij suggereert niet dat zwarte gaten materie tot nieuwe heelallen vermalen.",
-    "Digirman bul jerde avtordıń qaraqalpaqsha túsindirmesine kóre dán tartatuǵın ásbap mánisinde qollanıladı. Tas digirmanlar kóp mádeniyatlarda ushırasadı. Súwret — ápiwayılastırılǵan illyustraciya, anıqlanǵan tariyxıy buyım emes. Kosmos digirmanı — metafora: ol qara túynikler materiyanı maydalap, jańa álemlerdi payda etedi degen pikirdi bildirmeydi.",
-    "Дигирман бул жерде автордың қарақалпақша түсиндирмесине көре дән тартатуғын әсбап мәнисинде қолланылады. Тас дигирманлар көп мәдениятларда ушырасады. Сүўрет — әпиўайыластырылған иллюстрация, анықланған тарийхый буйым емес. Космос дигирманы — метафора: ол қара түйниклер материяны майдалап, жаңа әлемлерди пайда етеди деген пикирди билдирмейди."
+    "Digirman bul jerde avtordıń qaraqalpaqsha túsindirmesine kóre dán tartatuǵın ásbap mánisinde qollanıladı. Tas digirmanlar kóp mádeniyatlarda ushırasadı. Súwret — ápiwayılastırılǵan illyustraciya, anıqlanǵan tariyxıy buyım emes. Kosmos digirmanı — metafora: ol qara qurdımlar materiyanı maydalap, jańa álemlerdi payda etedi degen pikirdi bildirmeydi.",
+    "Дигирман бул жерде автордың қарақалпақша түсиндирмесине көре дән тартатуғын әсбап мәнисинде қолланылады. Тас дигирманлар көп мәдениятларда ушырасады. Сүўрет — әпиўайыластырылған иллюстрация, анықланған тарийхый буйым емес. Космос дигирманы — метафора: ол қара қурдымлар материяны майдалап, жаңа әлемлерди пайда етеди деген пикирди билдирмейди."
   ],
   "source": [
     "Read: NASA — anatomy of a black hole",
     "Lees: NASA — de anatomie van een zwart gat",
-    "Oqıń: NASA — qara túyniktiń dúzilisi",
-    "Оқың: NASA — қара түйниктиң дүзилиси"
+    "Oqıń: NASA — qara qurdımnıń dúzilisi",
+    "Оқың: NASA — қара қурдымның дүзилиси"
   ],
   "all": [
     "All journal entries",

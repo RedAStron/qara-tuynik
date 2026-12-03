@@ -10,8 +10,8 @@ let visible=true,userPaused=reduce.matches,pending=false,automaticPauses=0,messa
 const words={
 en:['Sound on','Mute','Tap Play to start the film.','Video unavailable. Watch the original on YouTube.','Explore the black hole','Play','Pause'],
 nl:['Geluid aan','Dempen','Tik op Afspelen om de film te starten.','Video niet beschikbaar. Bekijk het origineel op YouTube.','Verken het zwarte gat','Afspelen','Pauzeren'],
-'kaa-Latn':['Dawıstı qosıw','Dawıstı óshiriw','Filmdi baslaw ushın Play túymesin basıń.','Video ashılmadı. YouTube-ta originalın kóriń.','Qara túynikti izertleń','Oynatıw','Toqtatıw'],
-'kaa-Cyrl':['Даўысты қосыў','Даўысты өшириў','Фильмди баслаў ушын Play түймесин басың.','Видео ашылмады. YouTube-та оригиналын көриң.','Қара түйникти изертлең','Ойнатыў','Тоқтатыў']};
+'kaa-Latn':['Dawıstı qosıw','Dawıstı óshiriw','Filmdi baslaw ushın Play túymesin basıń.','Video ashılmadı. YouTube-ta originalın kóriń.','Qara qurdımdı izertleń','Oynatıw','Toqtatıw'],
+'kaa-Cyrl':['Даўысты қосыў','Даўысты өшириў','Фильмди баслаў ушын Play түймесин басың.','Видео ашылмады. YouTube-та оригиналын көриң.','Қара қурдымды изертлең','Ойнатыў','Тоқтатыў']};
 if(window.qaraTranslateCopy)for(const lang of ['ru','uz'])words[lang]=window.qaraTranslateCopy(words.en,lang);
 function labels(){
  const t=words[document.documentElement.lang]||words.en;
