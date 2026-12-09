@@ -25,6 +25,7 @@ function init(){
  'journal13.html':'.opening,.masthead',
  'journal14.html':'.hero',
  'journal15.html':'.hero',
+ 'journal16.html':'.hero',
  };
  const selectors=[zones[page],'.star-map,.photo-stage,.sky-viewport,.sky-tags,.compare .tag,.image-stage,.view-frame,.horizon-scene'].filter(Boolean).join(',');
  document.querySelectorAll(selectors).forEach(el=>el.classList.add('qt-dark-zone'));

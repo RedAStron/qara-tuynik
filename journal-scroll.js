@@ -2,14 +2,20 @@
   'use strict';
   const file = location.pathname.split('/').pop();
   document.querySelectorAll('nav.journal-quick').forEach(nav => {
-    if (!nav.querySelector('a[href="journal11.html"]')) { const a=document.createElement('a'); a.href='journal11.html'; a.textContent='11'; nav.append(a); }
-    if (!nav.querySelector('a[href="journal12.html"]')) {const a=document.createElement('a');a.href='journal12.html';a.textContent='12';nav.append(a);}
-    if (!nav.querySelector('a[href="journal13.html"]')) {const a=document.createElement('a');a.href='journal13.html';a.textContent='13';nav.append(a);}
-    if (!nav.querySelector('a[href="journal14.html"]')) {const a=document.createElement("a");a.href="journal14.html";a.textContent="14";nav.append(a);}
-    if (!nav.querySelector('a[href="journal15.html"]')) {const a=document.createElement("a");a.href="journal15.html";a.textContent="15";nav.append(a);}
+    if (!nav.querySelector('a[href="journal11.html"], a[href^="journal11.html?"]')) { const a=document.createElement('a'); a.href='journal11.html'; a.textContent='11'; nav.append(a); }
+    if (!nav.querySelector('a[href="journal12.html"], a[href^="journal12.html?"]')) {const a=document.createElement('a');a.href='journal12.html';a.textContent='12';nav.append(a);}
+    if (!nav.querySelector('a[href="journal13.html"], a[href^="journal13.html?"]')) {const a=document.createElement('a');a.href='journal13.html';a.textContent='13';nav.append(a);}
+    if (!nav.querySelector('a[href="journal14.html"], a[href^="journal14.html?"]')) {const a=document.createElement("a");a.href="journal14.html";a.textContent="14";nav.append(a);}
+    if (!nav.querySelector('a[href="journal15.html"], a[href^="journal15.html?"]')) {const a=document.createElement("a");a.href="journal15.html";a.textContent="15";nav.append(a);}
+    if (!Array.from(nav.querySelectorAll('a[href]')).some(a => new URL(a.href).pathname.split('/').pop() === 'journal16.html')) {
+      const a = document.createElement('a');
+      a.href = 'journal16.html';
+      a.textContent = '16';
+      nav.append(a);
+    }
     const links = Array.from(nav.querySelectorAll('a'));
     links.forEach(link => {
-      if (link.getAttribute('href') === file) link.setAttribute('aria-current', 'page');
+      if (new URL(link.href).pathname.split('/').pop() === file) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     });
     const active = nav.querySelector('[aria-current="page"]');

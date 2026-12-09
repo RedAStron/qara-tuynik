@@ -1,0 +1,38 @@
+.hero{min-height: min(81svh, 880px);background:#090a0d;isolation:isolate}
+.hero:after{z-index:-1;background:linear-gradient(90deg,#090a0df0 5%,#090a0db0 38%,transparent 80%)}
+.hero-copy{max-width:760px}
+.hero h1{max-width:8ch;text-wrap:balance;font-size:clamp(64px,9vw,138px);color:#fff1df}
+.hero .subtitle{color:#e0cbb5;max-width:38ch}
+.solar-art{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.hero-index{position:absolute;bottom:40px;right:9vw;font:11px monospace;letter-spacing:.15em;color:#d9b795}
+.intro{padding-bottom:0}
+.chapter{padding-block:52px}
+.chapter > p:last-child{margin-bottom:0}
+.figures{width:min(1100px,calc(100% - 48px));margin:12px auto 28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.figures figure{margin:0;border:1px solid #9a795854;border-radius:12px;overflow:hidden;background:#101319;color:#eadfd3}
+.figures svg{width:100%;height:auto;display:block;background:#0b0d12}
+.figures figcaption{padding:17px 20px 21px;color:#c5b7a7;font-size:14px;line-height:1.55}
+.figures figcaption strong{display:block;color:#ffddaf;letter-spacing:.08em;text-transform:uppercase;font:700 11px/1.5 system-ui,sans-serif;margin-bottom:6px}
+.figures svg text{font:500 14px system-ui,sans-serif;fill:#eddcca;text-anchor:middle}
+.figures svg .muted-label{fill:#bda891;font-size:11px;letter-spacing:1px}
+.experiment{max-width:790px;width:calc(100% - 52px);margin:0 auto 34px;border:1px solid #c7a16b40;border-radius:12px;background:#10151d;padding:22px 26px}
+.experiment h3{margin:0 0 15px}
+.readout{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
+.readout div{border-top:2px solid #74d3dc;padding:12px 0}
+.readout div+div{border-color:#e4a456}
+.readout dt{font-weight:650;font-size:15px}
+.readout dd{margin:6px 0 0;color:#c1b5a6;font-size:14px;line-height:1.6}
+.ending{min-height:54svh;padding-block:70px}
+html[data-qara-theme="solarized-light"] .readout dd{color:#354d51}
+@media(max-width:700px){
+ .hero{min-height:74svh;min-height:min(74svh,690px)}
+ .hero:after{background:linear-gradient(90deg,#090a0dd6,#090a0d4d),linear-gradient(0deg,#090a0d,transparent 58%)}
+ .hero h1{font-size:clamp(50px,12vw,80px)}
+ .solar-art{object-position:58% center}
+ .hero-index{display:none}
+ .figures{grid-template-columns:1fr;width:calc(100% - 32px);max-width:485px}
+ .chapter{padding-block:42px}
+ .readout{grid-template-columns:1fr}
+ .experiment{padding:18px}
+ footer nav{flex-wrap:wrap}
+}
