@@ -71,15 +71,22 @@
 #heart-at-home h2{color:inherit;font:400 clamp(38px,5.5vw,82px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:12px 0 26px}
 #heart-at-home small{display:block;color:#e5bc8b;letter-spacing:.17em;font:12px/1.6 monospace;letter-spacing:.14em;text-transform:uppercase}
 #heart-at-home img{display:block;width:100%;height:auto;border-radius:0}
-#heart-at-home .hh-view{position:relative;overflow:hidden;--cut:50%;aspect-ratio:1536/1037;background:#111}
-#heart-at-home .hh-view img+img{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
-#heart-at-home .hh-view input{position:absolute;inset:0;margin:0;height:100%;width:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
-#heart-at-home .hh-view:focus-within{outline:2px solid #e5bc8b;outline-offset:3px}
-#heart-at-home .hh-view i{position:absolute;left:var(--cut);top:0;height:100%;width:1px;background:#fff9;pointer-events:none}
-#heart-at-home .hh-view i:after{content:'‹  ›';white-space:pre;position:absolute;top:50%;transform:translate(-50%,-50%);background:#10141bc9;border:1px solid #fffc;border-radius:50%;width:42px;text-align:center;font:23px/42px Arial;color:white}
-#heart-at-home .hh-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:12px 0 0}
-#heart-at-home button{padding:9px 14px;min-height:44px;background:transparent;border:1px solid #ffffff42;color:inherit;border-radius:30px;font:14px Arial;cursor:pointer}
-#heart-at-home button:is(:hover,[aria-pressed=true]){color:#15110c;background:#ebc99f}
+#heart-at-home .hh-view{position:relative;overflow:hidden;--a:33%;--b:67%;aspect-ratio:2048/1383;background:#111;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;cursor:ew-resize;border-radius:6px}
+#heart-at-home .hh-view img{position:absolute;inset:0;pointer-events:none}
+#heart-at-home .hh-view img:nth-child(2){clip-path:inset(0 0 0 var(--a))}
+#heart-at-home .hh-view img:nth-child(3){clip-path:inset(0 0 0 var(--b))}
+#heart-at-home [role=slider]{position:absolute;top:0;bottom:0;left:var(--a);width:44px;transform:translateX(-50%);color:#ffe0a6}
+#heart-at-home [role=slider]:last-child{left:var(--b);color:#a6f1ef}
+#heart-at-home [role=slider]:before{content:'';position:absolute;inset:0 auto 0 50%;background:currentColor;width:1px;box-shadow:0 0 6px #000}
+#heart-at-home [role=slider]:after{content:'‹  ›';white-space:pre;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#0b111ad9;border:1px solid currentColor;border-radius:50%;width:36px;text-align:center;font:21px/36px Arial;box-shadow:0 2px 14px #0007}
+#heart-at-home [role=slider]:is(:focus-visible,:hover):after{box-shadow:0 0 0 3px #fff9;background:#080e18}
+#heart-at-home .hh-bar{display:flex;align-items:center;gap:6px;margin-top:16px;flex-wrap:wrap}
+#heart-at-home .hh-bar button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px clamp(8px,1.7vw,22px);background:transparent;border:1px solid #ffffff40;color:#eee;border-radius:24px;font:14px Arial;cursor:pointer}
+#heart-at-home .hh-bar button:last-child{margin-left:auto}
+#heart-at-home .hh-bar button:not(:last-child):before{content:'';width:14px;height:14px;border-radius:50%;background:linear-gradient(125deg,#ffc254,#47d4ec)}
+#heart-at-home .hh-bar button:nth-child(2):before{background:linear-gradient(125deg,#e1b992,#477dc3)}
+#heart-at-home .hh-bar button:nth-child(3):before{background:linear-gradient(125deg,#ff7379,#46ddd8)}
+#heart-at-home .hh-bar button:is(:hover,[aria-pressed=true]){color:#15110c;background:#ebc99f}
 #heart-at-home .hh-note{color:#c1c8cc;font-size:14px;text-align:center;margin:10px auto 0}
 #heart-at-home .hh-story{display:grid;grid-template-columns:34% 1fr;gap:7%;align-items:center;margin:clamp(40px,6vw,82px) auto 0;max-width:980px}
 #heart-at-home .hh-story p{font:400 clamp(21px,2.25vw,32px)/1.4 Georgia,serif;margin:16px 0}
@@ -94,12 +101,14 @@
 <small>IC 1805 &nbsp; / &nbsp; 19 · 12 · 2026 &nbsp; / &nbsp; 50 MIN</small>
 <h2 id="hh-title">The Heart Nebula</h2>
 <div class="hh-view">
-<img loading="lazy" width="1536" height="1037" src="assets/gallery/ic1805-deep.webp" alt="IC 1805">
-<img loading="lazy" width="1536" height="1037" src="assets/gallery/ic1805-soft.webp" alt="IC 1805">
-<i aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Compare" aria-describedby="hh-tip">
+<img loading="lazy" width="2048" height="1383" draggable="false" src="assets/gallery/ic1805-X.webp" alt="IC 1805 · 01">
+<img loading="lazy" width="2048" height="1383" draggable="false" src="assets/gallery/ic1805-XY.webp" alt="IC 1805 · 02">
+<img loading="lazy" width="2048" height="1383" draggable="false" src="assets/gallery/ic1805-XYZ.webp" alt="IC 1805 · 03">
+<div role="slider" tabindex="0" aria-describedby="hh-tip"></div>
+<div role="slider" tabindex="0" aria-describedby="hh-tip"></div>
 </div>
-<div class="hh-bar"><button type="button" value="100">Soft</button><button type="button" value="50">Compare</button><button type="button" value="0">Deep</button></div>
-<div class="hh-note" id="hh-tip">Drag across the stars to compare both edits.</div>
+<div class="hh-bar"><button type="button">01</button><button type="button">02</button><button type="button">03</button><button type="button">Compare</button></div>
+<div class="hh-note" id="hh-tip">Drag either divider to compare the three edits, or select a number to see one in full.</div>
 <div class="hh-story"><img loading="lazy" width="1152" height="1536" src="assets/gallery/ic1805-yard.webp" alt="Quattro 150P">
 <div><small>Netherlands</small><p>A few stars above the fence, a red tripod by the open door. Fifty minutes of light through the Quattro filled the gaps with blue and gold.</p>— I. Urazov
 <div class="hh-kit">Backyard Universe Carbon Quattro 150P<br>Askar Colour Magic D1 &nbsp; · &nbsp; 5 × 300 s<br>Askar Colour Magic D2 &nbsp; · &nbsp; 5 × 300 s</div></div></div>
@@ -371,32 +380,62 @@ new MutationObserver(()=>{byId('immersive-pause').textContent=byId('pause').text
 </script><script src="dutch.js?v=20261203-rebrand1"></script><script src="languages.js?v=20261203-rebrand1"></script><script src="collection-music.js?v=20261021-ru-uz1"></script><script src="home-explorer-data.js?v=20261010"></script><script src="home-explorer.js?v=20261021-ru-uz1"></script><script src="journal-navigation.js?v=20261209-j16"></script><script src="qara-icons.js?v=20261012"></script><script src="ai-acknowledgment.js?v=20261203-rebrand1"></script><script src="journal-archive.js?v=20261209-j16" defer></script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d3347047350048beb433fb60dbc5de76"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="star-field-home.js?v=20261021-ru-uz1"></script><script src="contact-card.js?v=20261203-rebrand1"></script><script src="between-two-skies.js?v=20261203-rebrand1" defer></script><script src="orion-first-light.js?v=20261203-rebrand1" defer></script><script>
 (()=>{
-const root=document.getElementById('heart-at-home'), view=root.querySelector('.hh-view'), slider=view.querySelector('input'), buttons=[...root.querySelectorAll('button')];
-function show(){
- view.style.setProperty('--cut',slider.value+'%');
- view.querySelector('i').hidden=['0','100'].includes(slider.value);
- buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.value===slider.value)));
- slider.setAttribute('aria-valuetext',buttons[0].textContent+' '+slider.value+'%, '+buttons[2].textContent+' '+(100-slider.value)+'%');
+const root=document.getElementById('heart-at-home'), view=root.querySelector('.hh-view');
+const handles=[...view.querySelectorAll('[role=slider]')], buttons=[...root.querySelectorAll('.hh-bar button')];
+let cuts=[33,67], mode=3, drag=null;
+function paint(){
+ const positions=[[100,100],[0,100],[0,0],cuts][mode];
+ handles.forEach((h,i)=>{
+  view.style.setProperty(i?'--b':'--a',positions[i]+'%');
+  h.hidden=mode!==3;
+  h.setAttribute('aria-valuemin',i?cuts[0]+14:7);
+  h.setAttribute('aria-valuemax',i?93:cuts[1]-14);
+  h.setAttribute('aria-valuenow',cuts[i]);
+ });
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(mode===i)));
 }
-buttons.forEach(b=>b.onclick=()=>{slider.value=b.value;show()});
-slider.oninput=show;
-const nodes=[root.querySelector('h2'),...buttons,root.querySelector('.hh-note'),root.querySelector('p')];
+buttons.forEach((b,i)=>b.onclick=()=>{mode=i;if(i===3)cuts=[33,67];paint()});
+function move(i,x){
+ cuts[i]=Math.round(Math.max(i?cuts[0]+14:7,Math.min(i?93:cuts[1]-14,x)));
+ paint();
+}
+function point(e){
+ const box=view.getBoundingClientRect();
+ return (e.clientX-box.left)*100/box.width;
+}
+view.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ mode=3;
+ const x=point(e),i=x<(cuts[0]+cuts[1])/2?0:1;
+ drag={id:e.pointerId,i};
+ view.setPointerCapture(e.pointerId);
+ move(i,x);
+ handles[i].focus({preventScroll:true});
+};
+view.onpointermove=e=>{if(drag?.id===e.pointerId)move(drag.i,point(e))};
+view.onpointerup=view.onpointercancel=view.onlostpointercapture=e=>{if(drag?.id===e.pointerId)drag=null};
+handles.forEach((h,i)=>h.onkeydown=e=>{
+ const x=cuts[i],step=e.shiftKey?5:1;
+ const next={ArrowLeft:x-step,ArrowRight:x+step,ArrowUp:x+step,ArrowDown:x-step,Home:0,End:100}[e.key];
+ if(next!==undefined){e.preventDefault();move(i,next)}
+});
+const nodes=[root.querySelector('h2'),buttons[3],root.querySelector('.hh-note'),root.querySelector('p')];
 const copy={
 en:[...nodes.map(n=>n.textContent),'The telescope on its red tripod beside the open garden shed'],
-nl:['De Hartnevel','Zacht','Vergelijk','Diep','Sleep over de sterren om beide bewerkingen te vergelijken.','Vanuit de deuropening zag ik een paar sterren boven de schutting. In vijftig minuten vulde de Quattro de ruimte ertussen met blauw en goud.','De telescoop op het rode statief naast de open schuur'],
-ru:['Туманность Сердце','Мягче','Сравнить','Глубже','Проведите по звёздам, чтобы сравнить две обработки.','Из открытой двери я видел несколько звёзд над забором. За пятьдесят минут Quattro заполнил пространство между ними голубым и золотым светом.','Телескоп на красной треноге у открытой двери сарая'],
-uz:['Yurak tumanligi','Mayin','Solishtirish','Chuqur','Ikkala talqinni solishtirish uchun yulduzlar ustida suring.','Ochiq eshikdan panjara tepasida bir nechta yulduzni ko‘rdim. Ellik daqiqada Quattro ular orasidagi bo‘shliqni moviy va oltin ranglarga to‘ldirdi.','Ochiq eshik yonidagi qizil uchoyoqqa o‘rnatilgan teleskop'],
-'kaa-Latn':['Júrek tumanlıǵı','Jumsaq','Salıstırıw','Tereń','Eki súwretti salıstırıw ushın juldızlar ústinen jıljıtıń.','Ashıq esikten diywal ústinde birneshe juldız kórindi. Elli minut ishinde Quattro olardıń arasın kógis hám altın reńler menen toltırdı.','Ashıq esik janındaǵı qızıl úshayaqta turǵan teleskop'],
-'kaa-Cyrl':['Жүрек туманлығы','Жумсақ','Салыстырыў','Терең','Еки сүўретти салыстырыў ушын жулдызлар үстинен жылжытың.','Ашық есиктен дийўал үстинде бирнеше жулдыз көринди. Елли минут ишинде Quattro олардың арасын көгис ҳәм алтын реңлер менен толтырды.','Ашық есик жанындағы қызыл үшаяқта турған телескоп']
+nl:['De Hartnevel','Vergelijk','Sleep een van de lijnen om de drie bewerkingen te vergelijken of kies een nummer voor de volledige foto.','Vanuit de deuropening zag ik een paar sterren boven de schutting. In vijftig minuten vulde de Quattro de ruimte ertussen met blauw en goud.','De telescoop op het rode statief naast de open schuur'],
+ru:['Туманность Сердце','Сравнить','Перетаскивайте линии, чтобы сравнить три обработки, или выберите номер, чтобы увидеть снимок целиком.','Из открытой двери я видел несколько звёзд над забором. За пятьдесят минут Quattro заполнил пространство между ними голубым и золотым светом.','Телескоп на красной треноге у открытой двери сарая'],
+uz:['Yurak tumanligi','Solishtirish','Uchta talqinni solishtirish uchun chiziqlarni suring yoki bitta tasvirni to‘liq ko‘rish uchun raqamni tanlang.','Ochiq eshikdan panjara tepasida bir nechta yulduzni ko‘rdim. Ellik daqiqada Quattro ular orasidagi bo‘shliqni moviy va oltin ranglarga to‘ldirdi.','Ochiq eshik yonidagi qizil uchoyoqqa o‘rnatilgan teleskop'],
+'kaa-Latn':['Júrek tumanlıǵı','Salıstırıw','Úsh súwretti salıstırıw ushın sızıqlardı jıljıtıń yamasa bir súwretti tolıq kóriw ushın nomerdi tańlań.','Ashıq esikten diywal ústinde birneshe juldız kórindi. Elli minut ishinde Quattro olardıń arasın kógis hám altın reńler menen toltırdı.','Ashıq esik janındaǵı qızıl úshayaqta turǵan teleskop'],
+'kaa-Cyrl':['Жүрек туманлығы','Салыстырыў','Үш сүўретти салыстырыў ушын сызықларды жылжытың ямаса бир сүўретти толық көриў ушын номерди таңлаң.','Ашық есиктен дийўал үстинде бирнеше жулдыз көринди. Елли минут ишинде Quattro олардың арасын көгис ҳәм алтын реңлер менен толтырды.','Ашық есик жанындағы қызыл үшаяқта турған телескоп']
 };
 function translate(){
  const lang=document.getElementById('site-language')?.value||document.documentElement.lang;
  const t=copy[lang]||copy.en;
  root.lang=copy[lang]?lang:'en';
  nodes.forEach((n,i)=>n.textContent=t[i]);
- slider.setAttribute('aria-label',t[2]+' · IC 1805');
- root.querySelectorAll('img').forEach((img,i)=>img.alt=i===2?t[6]:t[0]+' · '+t[i?1:3]);
- show();
+ handles.forEach((h,i)=>h.setAttribute('aria-label',t[1]+' · 0'+(i+1)+' / 0'+(i+2)));
+ root.querySelectorAll('img').forEach((img,i)=>img.alt=i===3?t[4]:t[0]+' · 0'+(i+1));
+ paint();
 }
 document.addEventListener('change',e=>{if(e.target.id==='site-language')translate()});
 new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
