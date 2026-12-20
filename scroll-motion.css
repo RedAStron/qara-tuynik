@@ -12,3 +12,32 @@ html { scroll-behavior: smooth; scroll-padding-top: 72px; }
   .qt-interactive:hover::after { opacity:1; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .qt-reveal { opacity:1!important; transform:none!important; filter:none!important; } }
+
+/* Keep the opening transparent. The backdrop only appears after scrolling. */
+html.qt-glass body #opening-header {
+  position:fixed!important;
+  top:0!important;
+  transition:background-color .5s ease, box-shadow .5s ease, padding .45s ease,
+             -webkit-backdrop-filter .5s ease, backdrop-filter .5s ease;
+}
+html.qt-glass.qt-scrolled body #opening-header {
+  background:rgba(6,8,11,.88)!important;
+  box-shadow:0 1px 0 rgba(245,232,210,.15)!important;
+  padding-block:8px!important;
+  -webkit-backdrop-filter:blur(16px) saturate(115%);
+  backdrop-filter:blur(16px) saturate(115%);
+}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  html.qt-glass.qt-scrolled body #opening-header {background:rgba(6,8,11,.68)!important}
+}
+html.qt-glass {scroll-padding-top:var(--qt-nav-offset,100px)}
+html.qt-glass #heart-at-home {scroll-margin-top:0}
+html.qt-glass .qt-reveal:focus-within {opacity:1;transform:none;filter:none;transition:none}
+@media (max-height:480px) {
+  html.qt-glass body #opening-header {position:absolute!important}
+  html.qt-glass {scroll-padding-top:8px}
+}
+@media (prefers-reduced-motion:reduce) {
+  html.qt-glass body #opening-header {transition:none!important}
+  html.qt-glass {scroll-behavior:auto!important}
+}

@@ -25,7 +25,6 @@ function init(){
  'journal13.html':'.opening,.masthead',
  'journal14.html':'.hero',
  'journal15.html':'.hero',
- 'journal16.html':'.hero',
  };
  const selectors=[zones[page],'.star-map,.photo-stage,.sky-viewport,.sky-tags,.compare .tag,.image-stage,.view-frame,.horizon-scene'].filter(Boolean).join(',');
  document.querySelectorAll(selectors).forEach(el=>el.classList.add('qt-dark-zone'));
@@ -41,4 +40,66 @@ function init(){
  window.addEventListener('storage',e=>{if(e.key===key)apply(e.newValue==='solarized-light'?'solarized-light':'dark',false);});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+/* Qara Qurdim — wheel easing on ordinary document pages. */
+(() => {
+  'use strict';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const fine = matchMedia('(any-pointer: fine)');
+  let frame = 0, dest = 0, last = 0, time = 0;
+  function cancel() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+  }
+  function limit(y) {
+    return Math.max(0, Math.min(document.scrollingElement.scrollHeight - innerHeight, y));
+  }
+  function tick(now) {
+    frame = 0;
+    if (Math.abs(scrollY-last)>1 || reduced.matches || document.hidden) return;
+    dest = limit(dest);
+    const dt = Math.max(4, Math.min(60, now-time));
+    time = now;
+    const distance = dest-last;
+    const next = Math.abs(distance)<1 ? dest : last + distance*(1-Math.exp(-dt/82));
+    window.scrollTo({top:next, left:scrollX, behavior:'instant'});
+    last = next;
+    if (next!==dest && Math.abs(scrollY-next)<=1) frame = requestAnimationFrame(tick);
+  }
+  function wheel(e) {
+    if (!document.scrollingElement || reduced.matches || !fine.matches ||
+        e.defaultPrevented || !e.cancelable || e.ctrlKey || e.metaKey || e.altKey ||
+        e.shiftKey || !e.deltaY || Math.abs(e.deltaX)>=Math.abs(e.deltaY) ||
+        document.fullscreenElement || document.querySelector('dialog[open],.hero.immersive')) {
+      cancel(); return;
+    }
+    const root = document.documentElement;
+    if ([root,document.body].some(el=>/hidden|clip/.test(getComputedStyle(el).overflowY))) {
+      cancel(); return;
+    }
+    for (const el of e.composedPath()) {
+      if (el===document.body || el===root) break;
+      if (!(el instanceof Element)) continue;
+      if (el.matches('select,input,textarea,video[controls],audio,[contenteditable],[role="slider"],[role="dialog"],[data-native-scroll]') ||
+          (el.scrollHeight>el.clientHeight+1 && /auto|scroll/.test(getComputedStyle(el).overflowY))) {
+        cancel(); return;
+      }
+    }
+    const delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?innerHeight:1);
+    if (frame && (Math.abs(scrollY-last)>1 || delta*(dest-last)<0)) cancel();
+    const target=limit((frame?dest:scrollY)+delta);
+    if (!frame && target===scrollY) return;
+    e.preventDefault();
+    dest=target;
+    if (!frame) {
+      last=scrollY;
+      time=performance.now();
+      frame=requestAnimationFrame(tick);
+    }
+  }
+  window.addEventListener('wheel',wheel,{passive:false});
+  for (const type of ['touchstart','pointerdown','keydown','hashchange','pagehide','resize','blur']) {
+    window.addEventListener(type,cancel,{capture:true,passive:true});
+  }
 })();

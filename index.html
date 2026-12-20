@@ -66,7 +66,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="stylesheet" href="qara-theme.css?v=20261019"><script src="qara-theme.js?v=20261203-rebrand1"></script><link rel="stylesheet" href="opening-cinema.css?v=20261021-reflection1"><script defer src="opening-cinema.js?v=20261203-rebrand1"></script><link rel="stylesheet" href="cosmic-corridor.css?v=20261203-rebrand1"><script defer src="cosmic-corridor.js?v=20261019-1"></script><link rel="stylesheet" href="between-two-skies.css?v=20261024-1"><link rel="stylesheet" href="scroll-motion.css?v=20261203-rebrand1"><script defer src="scroll-motion.js?v=20261203-rebrand1"></script><link rel="stylesheet" href="orion-first-light.css?v=2"><style>#heart-at-home{position:relative;z-index:1;max-width:1320px;margin:auto;padding:clamp(54px,7vw,100px) 5vw;color:#f4efe7;background:#090c10;font:16px/1.6 Arial,sans-serif;scroll-margin-top:50px}
+<link rel="stylesheet" href="qara-theme.css?v=20261019"><script src="qara-theme.js?v=20261220-field2"></script><link rel="stylesheet" href="opening-cinema.css?v=20261021-reflection1"><script defer src="opening-cinema.js?v=20261203-rebrand1"></script><link rel="stylesheet" href="cosmic-corridor.css?v=20261203-rebrand1"><script defer src="cosmic-corridor.js?v=20261019-1"></script><link rel="stylesheet" href="between-two-skies.css?v=20261024-1"><link rel="stylesheet" href="scroll-motion.css?v=20261220-field2"><script defer src="scroll-motion.js?v=20261220-field2"></script><link rel="stylesheet" href="orion-first-light.css?v=2"><style>#heart-at-home{position:relative;z-index:1;max-width:1320px;margin:auto;padding:clamp(54px,7vw,100px) 5vw;color:#f4efe7;background:#090c10;font:16px/1.6 Arial,sans-serif;scroll-margin-top:50px}
 #heart-at-home *{box-sizing:border-box}
 #heart-at-home h2{color:inherit;font:400 clamp(38px,5.5vw,82px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:12px 0 26px}
 #heart-at-home small{display:block;color:#e5bc8b;letter-spacing:.17em;font:12px/1.6 monospace;letter-spacing:.14em;text-transform:uppercase}
@@ -95,12 +95,98 @@
 #heart-at-home .hh-story p{font:400 clamp(21px,2.25vw,32px)/1.4 Georgia,serif;margin:16px 0}
 #heart-at-home .hh-kit{margin-top:24px;padding-top:18px;border-top:1px solid #ffffff30;color:#c1c8cc;font-size:15px;line-height:1.9}
 @media(max-width:680px){#heart-at-home .hh-story{display:block}#heart-at-home .hh-story img{margin-bottom:26px}#heart-at-home button{padding:8px 10px;font-size:13px}#heart-at-home small{font-size:11px}}
+</style><style>#qq-field{position:relative;z-index:1;background:#06080b;color:#f8f6f0;font:16px/1.5 Arial,sans-serif;--nav:var(--qt-nav-offset,12px)}
+#qq-field *{box-sizing:border-box}
+#qq-field img{display:block;width:100%;height:100%;object-fit:cover;border-radius:0}
+#qq-field :is(h2,h3){font:400 clamp(44px,7vw,116px)/1.02 Arial,sans-serif;letter-spacing:-.055em;margin:18px 0;color:inherit;text-wrap:balance}
+#qq-field :is(small,.qq-track,.qq-tabs,a){color:#f2d6ad;font:12px/1.6 monospace;letter-spacing:.11em;text-decoration:none}
+#qq-field a{display:inline-block;padding:12px 10px}
+#qq-field a:hover,#qq-field a:focus-visible{color:white;text-decoration:underline}
+.qq-flight{position:relative;isolation:isolate}
+.qq-sky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#050609;z-index:-1}
+.qq-sky img{transform-origin:49% 50%}
+.qq-sky:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#04070b50,transparent 28%,#0306083d 58%,#040608ee)}
+.qq-track{position:absolute;bottom:4%;left:6%;right:6%;display:flex;align-items:center;gap:15px;z-index:1}
+.qq-track i{height:1px;flex:1;background:linear-gradient(90deg,#ffdfa5 var(--progress,0%),#fff4 0)}
+.qq-caption{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:15vh 6vw;position:relative;text-shadow:0 2px 24px #000,0 1px 5px #000}
+.qq-sky+.qq-caption{margin-top:-100vh;margin-top:-100svh;align-items:flex-end}
+.qq-caption:nth-child(3){justify-content:flex-end}
+.qq-caption:nth-child(3)>div{max-width:620px}
+.qq-caption:last-child{justify-content:center;text-align:center}
+.qq-atlas{display:grid;grid-template-columns:1.75fr 1fr;gap:6vw;padding:9vh 5vw;max-width:1800px;margin:auto;align-items:start}
+.qq-panel{position:sticky;top:max(var(--nav),14vh);z-index:2;background:#06080b}
+.qq-window,.qq-map{position:relative;aspect-ratio:2048/1383;overflow:hidden}
+.qq-window{width:min(100%,88vh);margin:auto}
+.qq-layers,.qq-layers img,.qq-map i{position:absolute;inset:0}
+.qq-layers{transform-origin:0 0}
+.qq-layers img+img{opacity:0}
+.qq-map{position:absolute;bottom:4%;left:3%;width:20%;box-shadow:0 0 0 3px #090a0bcc}
+.qq-map i{border:1px solid white;box-shadow:0 0 0 160px #0007}
+.qq-tabs{display:flex;align-items:center;border-bottom:1px solid #fff3;width:min(100%,88vh);margin:auto}
+.qq-tabs span{margin-right:auto}
+#qq-field .qq-tabs a{min-width:44px;text-align:center;color:#aaa}
+#qq-field .qq-tabs a[aria-current=true]{color:white;box-shadow:0 1px #ffda98}
+.qq-notes>div{min-height:72vh;min-height:72svh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid #fff3;padding:32px 0;scroll-margin-top:10vh}
+#qq-field h3{font-size:clamp(34px,4vw,70px)}
+#qq-field p{margin:0;color:#e3e1dd;max-width:36ch;line-height:1.55}
+@media(max-width:780px),(max-aspect-ratio:4/5){
+.qq-atlas{display:block;padding:0 5vw 6vh}
+.qq-panel{top:var(--nav);padding-top:6px;box-shadow:0 -160px #06080b}
+.qq-window,.qq-tabs{width:min(100%,53svh)}
+.qq-notes>div{min-height:60svh;justify-content:flex-start;padding:6vh 0;scroll-margin-top:45svh}
+#qq-field h3{font-size:32px;margin:10px 0}
+#qq-field .qq-track{font-size:10px}
+.qq-tabs a{padding:10px}
+}
+@media(prefers-reduced-motion:reduce),(max-height:490px){
+.qq-sky,.qq-panel{position:relative;top:auto;box-shadow:none}
+.qq-sky{height:65vh}
+.qq-sky+.qq-caption{margin-top:0}
+.qq-caption,.qq-notes>div{min-height:auto;padding:28px 6vw;justify-content:flex-start;text-align:left}
+.qq-atlas{display:block;padding:4vh 5vw}
+.qq-notes>div{scroll-margin-top:0}
+.qq-tabs{display:none}
+}
+@media(min-height:491px) and (prefers-reduced-motion:no-preference){
+ .qq-notes{padding-block:12vh 14vh}
+ .qq-caption:focus-within>div{opacity:1!important}
+}
+@media(max-width:780px),(max-aspect-ratio:4/5){
+ .qq-panel{box-shadow:0 -160px #06080b,0 -80px #06080b}
+ .qq-notes{padding-block:0 28svh}
+}
+@media(prefers-reduced-motion:reduce),(max-height:490px){
+ .qq-notes{padding-block:0}
+ .qq-panel{box-shadow:none}
+}
 </style></head><body>
 <header id="opening-header"><a href="#" class="brand" aria-label="Qara Qurdım home"><i aria-hidden="true"></i>QARA QURDIM</a><nav class="site-nav" aria-label="Main navigation"><a href="#journal" data-j="journal">Journal</a><a href="#gallery">Photographs</a><a href="collection.html?v=20261203-rebrand1">Explore the collection</a><a href="#collection">Films</a><a href="#observer">About me</a></nav></header>
 <main><section id="opening-cinema" class="qt-dark-zone" aria-label="Cosmic Ocean Portal opening film">
 <figure class="opening-frame"><video id="opening-film" data-desktop-src="assets/films/cosmic-ocean-portal.mp4" data-mobile-src="assets/films/cosmic-ocean-reflection-mobile.mp4" width="910" height="512" autoplay muted loop playsinline preload="metadata" poster="opening-preview.jpg" aria-label="Trisseract — Cosmic Ocean Portal"></video></figure>
 <div class="opening-bottom"><p class="opening-credit"><strong>Trisseract · Cosmic Ocean Portal</strong>Video &amp; music: <a href="https://www.youtube.com/@TheAmbientLuminary" target="_blank" rel="noopener">The Ambient Luminary</a> · <a href="https://www.youtube.com/watch?v=4IyrGMrPM2g" target="_blank" rel="noopener">Watch the original on YouTube</a></p><div class="opening-actions"><button id="opening-play" type="button" aria-controls="opening-film">Play</button><button id="opening-sound" type="button" aria-pressed="false">Sound on</button><a class="opening-skip" href="#black-hole"><span data-opening-skip>Explore the black hole</span><svg width="16" height="22" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1v18M2 13l6 6 6-6"/></svg></a></div></div><p id="opening-status" class="opening-status" role="status"></p></section><section id="black-hole" class="hero" aria-label="Interactive black hole"><canvas id="space" role="img" aria-label="Animated artistic black hole with a flowing golden accretion disk and star field"></canvas><div id="fallback" hidden>This browser cannot display the interactive scene. Please open this file in a browser with WebGL enabled.</div><div class="hero-heading"><div class="intro"><p class="eyebrow">Beyond the visible</p><h1><span>QARA QURDIM</span></h1><p class="cyrillic" lang="kaa">Қара қурдым</p></div><div class="hero-entry"><button id="immersive-open" type="button">Explore the black hole</button></div></div><div class="immersive-bar"><button id="immersive-close" type="button">Exit exploration</button><button id="immersive-pause" type="button">Pause motion</button></div><div class="caption"><strong>The edge of light</strong><p>A journey into the darkness<br>that shapes the universe.</p></div><div class="indicator">01 / BLACK HOLE<b>AN ARTISTIC EXPLORATION</b></div><div class="controls"><div class="control"><label for="angle">Viewing angle <output id="angle-value">10°</output></label><input id="angle" type="range" min="3" max="55" value="10"></div><div class="control"><label for="zoom">Zoom <output id="zoom-value">1.0×</output></label><input id="zoom" type="range" min="70" max="140" value="100"></div><div class="control quality"><label for="quality">Detail</label><select id="quality"><option value="low">Low · faster</option><option value="balanced" selected>Balanced</option><option value="high">High</option></select></div><div class="actions"><button id="pause" type="button" aria-pressed="false">Pause motion</button><button id="reset" type="button">Reset</button></div></div><div class="soundbar"><button id="sound" type="button" aria-pressed="false">Music off</button><div class="control"><label for="volume">Volume <output id="volume-value">35%</output></label><input id="volume" type="range" min="0" max="100" value="35"></div><span id="audio-status" role="status">Exploring The Universe</span></div></section>
-<div id="cosmic-corridor-backdrop" aria-hidden="true"></div><article id="heart-at-home" class="qt-dark-zone" data-j="heart-at-home" aria-labelledby="hh-title">
+<div id="cosmic-corridor-backdrop" aria-hidden="true"></div><section id="qq-field" class="qt-dark-zone" aria-label="IC 1805">
+<div class="qq-flight">
+  <div class="qq-sky"><img src="assets/gallery/ic1805-X.webp" alt="" loading="lazy"><div class="qq-track">IC 1805 <i></i> 19 · 12 · 2026</div></div>
+  <div class="qq-caption"><div><small>QARA QURDIM &nbsp; / &nbsp; 01</small><h2>The Heart Nebula</h2><a href="#heart-at-home">↓ &nbsp; Compare</a></div></div>
+  <div class="qq-caption"><div><small>QUATTRO 150P &nbsp; / &nbsp; 50 MIN</small><h2>Ten exposures</h2><p>Askar D1 &nbsp; · &nbsp; 5 × 300 s<br>Askar D2 &nbsp; · &nbsp; 5 × 300 s</p></div></div>
+  <div class="qq-caption"><div><small>IC 1805 &nbsp; / &nbsp; 02</small><h2>Melotte 15</h2></div></div>
+</div>
+<div class="qq-atlas">
+  <div class="qq-panel">
+    <div class="qq-window">
+      <div class="qq-layers"><img src="assets/gallery/ic1805-X.webp" loading="lazy" alt="IC 1805"><img src="assets/gallery/ic1805-XY.webp" loading="lazy" alt=""><img src="assets/gallery/ic1805-XYZ.webp" loading="lazy" alt=""></div>
+      <div class="qq-map" aria-hidden="true"><img src="assets/gallery/ic1805-X.webp" loading="lazy" alt=""><i></i></div>
+    </div>
+    <div class="qq-tabs"><span>IC 1805</span><a href="#qq-1">01</a><a href="#qq-2">02</a><a href="#qq-3">03</a></div>
+  </div>
+  <div class="qq-notes">
+    <div id="qq-1"><small>01 &nbsp; / &nbsp; X</small><h3>Blue and gold</h3><p></p></div>
+    <div id="qq-2"><small>02 &nbsp; / &nbsp; XY</small><h3>At the centre</h3><p></p></div>
+    <div id="qq-3"><small>03 &nbsp; / &nbsp; XYZ</small><h3>The Fish Head</h3><p></p></div>
+  </div>
+</div>
+</section>
+<article id="heart-at-home" class="qt-dark-zone" data-j="heart-at-home" aria-labelledby="hh-title">
 <small>IC 1805 &nbsp; / &nbsp; 19 · 12 · 2026 &nbsp; / &nbsp; 50 MIN</small>
 <h2 id="hh-title">The Heart Nebula</h2>
 <div class="hh-view">
@@ -401,7 +487,30 @@ function paint(){
  });
  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(mode===i)));
 }
-buttons.forEach((b,i)=>b.onclick=()=>{mode=i;if(i===3)cuts=[33,67];paint()});
+let fadeLayer;
+function clearFade(){fadeLayer?.remove();fadeLayer=null}
+buttons.forEach((b,i)=>b.onclick=()=>{
+ clearFade();
+ if(i!==mode && i!==3 && !matchMedia('(prefers-reduced-motion: reduce)').matches && view.animate){
+   // Freeze the previous crop before changing the two divider positions.
+   const layer=document.createElement('div');
+   layer.setAttribute('aria-hidden','true');
+   layer.style.cssText='position:absolute;inset:0;pointer-events:none;z-index:5';
+   for(const img of view.querySelectorAll(':scope > img')){
+     const copy=img.cloneNode(false);
+     copy.loading='eager';
+     copy.style.clipPath=getComputedStyle(img).clipPath;
+     layer.append(copy);
+   }
+   view.append(layer);
+   fadeLayer=layer;
+   layer.animate([{opacity:1},{opacity:0}],{duration:550,easing:'ease',fill:'forwards'}).onfinish=()=>{
+     layer.remove();
+     if(fadeLayer===layer)fadeLayer=null;
+   };
+ }
+ mode=i;if(i===3)cuts=[33,67];paint();
+});
 function move(i,x){
  cuts[i]=Math.round(Math.max(i?cuts[0]+14:7,Math.min(i?93:cuts[1]-14,x)));
  paint();
@@ -412,6 +521,7 @@ function point(e){
 }
 view.onpointerdown=e=>{
  if(!e.isPrimary||e.button!==0)return;
+ clearFade();
  mode=3;
  const x=point(e),i=x<(cuts[0]+cuts[1])/2?0:1;
  drag={id:e.pointerId,i};
@@ -441,7 +551,7 @@ function translate(){
  root.lang=copy[lang]?lang:'en';
  nodes.forEach((n,i)=>n.textContent=t[i]);
  handles.forEach((h,i)=>h.setAttribute('aria-label',t[1]+' · 0'+(i+1)+' / 0'+(i+2)));
- root.querySelectorAll('img').forEach((img,i)=>img.alt=i===3?t[4]:t[0]+' · 0'+(i+1));
+ root.querySelectorAll('img:not([aria-hidden=true] img)').forEach((img,i)=>img.alt=i===3?t[4]:t[0]+' · 0'+(i+1));
  paint();
 }
 document.addEventListener('change',e=>{if(e.target.id==='site-language')translate()});
@@ -449,6 +559,60 @@ new MutationObserver(translate).observe(document.documentElement,{attributes:tru
 translate();
 })();
 </script>
-</body></html>
+<script>(()=>{
+const s=document.getElementById('qq-field'),one=q=>s.querySelector(q),all=q=>[...s.querySelectorAll(q)];
+const sky=one('.qq-sky'),hero=one('.qq-sky img'),flight=one('.qq-flight'),layers=one('.qq-layers'),map=one('.qq-map i'),tabs=all('.qq-tabs a'),notes=all('.qq-notes>div'),pics=all('.qq-layers img'),caps=all('.qq-caption>div');
+const plain=matchMedia('(prefers-reduced-motion:reduce),(max-height:490px)'), narrow=matchMedia('(max-width:780px),(max-aspect-ratio:4/5)');
+const text={
+ en:['Ten exposures','Blue and gold','Follow the golden rim around the blue centre.','At the centre','The bright stars of Melotte 15 gather beside a dark pillar.','The Fish Head','In the lower right, a second nebula comes into view. NGC 896.'],
+ nl:['Tien opnamen','Blauw en goud','Volg de gouden rand rond het blauwe hart.','In het midden','De heldere sterren van Melotte 15 staan naast een donkere pilaar.','De Vissenkop','Rechtsonder verschijnt een tweede nevel. NGC 896.'],
+ ru:['Десять кадров','Синий и золотой','Проследите за золотым краем вокруг голубого центра.','В центре','Яркие звёзды Мелотт 15 собрались у тёмного столба.','Рыбья голова','Справа внизу появляется ещё одна туманность. NGC 896.'],
+ uz:['O‘nta kadr','Moviy va oltin','Moviy markaz atrofidagi oltin hoshiyani kuzating.','Markazda','Melotte 15 ning yorqin yulduzlari qorong‘i ustun yonida to‘plangan.','Baliq boshi','Pastki o‘ng burchakda yana bir tumanlik ko‘rinadi. NGC 896.'],
+ 'kaa-Latn':['On kadr','Kók hám altın','Kók oraydı qorshaǵan altın reńli shetine qarań.','Orayında','Melotte 15 tiń jaqtı juldızları qarańǵı baǵana janında toplanǵan.','Balıq bası','Tómengi oń múyeshte jáne bir túmanlıq kórinedi. NGC 896.'],
+ 'kaa-Cyrl':['Он кадр','Көк ҳәм алтын','Көк орайды қоршаған алтын реңли шетине қараң.','Орайында','Melotte 15 тиң жақты жулдызлары қараңғы бағана жанында топланған.','Балық басы','Төменги оң мүйеште және бир туманлық көринеди. NGC 896.']
+};
+const article=document.getElementById('heart-at-home');
+function translate(){
+ const t=text[article.lang]||text.en;
+ s.lang=article.lang||'en';
+ one('h2').textContent=article.querySelector('h2').textContent;
+ one('.qq-caption a').textContent='↓  '+article.querySelector('.hh-bar button:last-child').textContent;
+ caps[1].querySelector('h2').textContent=t[0];
+ notes.forEach((n,i)=>{n.querySelector('h3').textContent=t[1+2*i];n.querySelector('p').textContent=t[2+2*i]});
+ schedule();
+}
+const clamp=v=>Math.min(1,Math.max(0,v)),ease=v=>{v=clamp(v);return v*v*(3-2*v)};
+function crop(a,b){
+ const z=1+1.05*a+.78*b,x=.49*(z-1)+.305*b*z,y=.50*(z-1)+.30*b*z;
+ return [z,x,y];
+}
+let pending=false;
+function render(){
+ pending=false;
+ const box=s.getBoundingClientRect(),h=innerHeight;
+ if(box.top>h*1.3||box.bottom<-.3*h)return;
+ const flat=plain.matches,r=flight.getBoundingClientRect(),height=sky.offsetHeight;
+ const progress=flat?0:clamp(-r.top/Math.max(1,r.height-height));
+ const stop=narrow.matches?Math.max(0,parseFloat(getComputedStyle(one(".qq-panel")).top)||0)+one(".qq-panel").offsetHeight+h*.21:h*.53;
+ const d=notes.map(n=>{const b=n.getBoundingClientRect();return b.top+(narrow.matches?Math.min(b.height*.5,h*.18):b.height*.5)-stop});
+ const phase=i=>ease(-d[i]/Math.max(1,d[i+1]-d[i]));
+ const a=flat?0:phase(0),b=flat?0:phase(1),[z,x,y]=crop(a,b);
+ const amounts=caps.map(c=>{const q=c.getBoundingClientRect();return flat?1:ease((h-q.top)/(.22*h))*ease(q.bottom/(.22*h))});
+ hero.style.transform='scale('+(1+1.38*ease(progress))+')';
+ sky.style.setProperty('--progress',progress*100+'%');
+ caps.forEach((el,i)=>el.style.opacity=amounts[i]);
+ layers.style.transform='translate('+(-100*x)+'%,'+(-100*y)+'%) scale('+z+')';
+ pics[1].style.opacity=a;pics[2].style.opacity=b;
+ map.style.cssText='left:'+100*x/z+'%;top:'+100*y/z+'%;width:'+100/z+'%;height:'+100/z+'%';
+ tabs.forEach((el,i)=>el.setAttribute('aria-current',String(i===(b>=.5?2:a>=.5?1:0))));
+}
+function schedule(){if(!pending){pending=true;requestAnimationFrame(render)}}
+translate();
+new MutationObserver(translate).observe(article,{attributes:true,attributeFilter:['lang']});
+for(const event of ['scroll','resize','pageshow'])addEventListener(event,schedule,{passive:true});
+plain.addEventListener('change',schedule);
+if(window.ResizeObserver)new ResizeObserver(schedule).observe(s);
+})();
+</script></body></html>
 
 

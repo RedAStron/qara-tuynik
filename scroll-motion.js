@@ -4,7 +4,7 @@
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const init = () => {
     const selectors = [
-      '#journal > h2', '#journal > .journal-intro', '.journal-card',
+      '#hh-title', '.hh-film', '#journal > h2', '#journal > .journal-intro', '.journal-card',
       '.gallery .section-heading', '.photo-card',
       '.collection .section-heading', '.collection > h2',
       '.observer-copy', '.observer-scenes figure',
@@ -43,4 +43,22 @@
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, {once:true});
   else init();
+})();
+
+(() => {
+  const header=document.getElementById('opening-header');
+  if (!header) return;
+  const html=document.documentElement;
+  html.classList.add('qt-glass');
+  function update() {
+    html.classList.toggle('qt-scrolled',scrollY>24);
+  }
+  function measure() {
+    html.style.setProperty('--qt-nav-offset',Math.ceil(header.getBoundingClientRect().height+12)+'px');
+  }
+  update(); measure();
+  addEventListener('scroll',update,{passive:true});
+  addEventListener('pageshow',update);
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(header);
+  else addEventListener('resize',measure);
 })();
