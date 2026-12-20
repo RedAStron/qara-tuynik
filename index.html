@@ -161,7 +161,108 @@
 }
 </style><style>#journey-links{display:flex;gap:4px 26px;flex-wrap:wrap;border-block:1px solid #a68d6966;padding:8px 0;margin:0 0 34px}#journey-links a{display:flex;align-items:center;min-height:44px;font:13px monospace;color:#eac898;text-decoration:none}#journey-links a:hover{text-decoration:underline}</style></head><body>
 <header id="opening-header"><a href="#" class="brand" aria-label="Qara Qurdım home"><i aria-hidden="true"></i>QARA QURDIM</a><nav class="site-nav" aria-label="Main navigation"><a href="#journal" data-j="journal">Journal</a><a href="#gallery">Photographs</a><a href="collection.html?v=20261203-rebrand1">Explore the collection</a><a href="#collection">Films</a><a href="#observer">About me</a></nav></header>
-<main><section id="opening-cinema" class="qt-dark-zone" aria-label="Cosmic Ocean Portal opening film">
+<main><style>
+#into-heart{position:relative;isolation:isolate;overflow:hidden;height:100vh;height:100svh;min-height:520px;background:#030406;color:#fff7ec;font:14px Arial,sans-serif;display:flex;align-items:center;text-align:left}
+#into-heart .sky{position:absolute;inset:0;background:center 40%/cover url("assets/films/flight-cover.webp");z-index:-2;animation:approach 34s ease-in-out infinite alternate}
+@keyframes approach{to{transform:scale(1.16) translate(-2%,1%)}}
+#into-heart:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#030406 0%,transparent 33%,transparent 70%,#050609a8),linear-gradient(90deg,#03050add,transparent 71%)}
+#into-heart .copy{margin:5vh 6vw 0}
+#into-heart .tag,#into-heart .down{font:11px/1.5 Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;color:#ffdaa4;text-decoration:none}
+#into-heart .tag:before{content:"";display:inline-block;width:42px;border-top:1px solid;vertical-align:middle;margin-right:15px}
+#into-heart h1{font:normal clamp(48px,7vw,125px)/1.08 Georgia,serif;letter-spacing:-.05em;margin:19px 0 12px;color:#fff7ec;text-transform:none;text-shadow:0 2px 22px #0007}
+#into-heart h1 em{font-weight:400;color:#ffe1b3}
+#into-heart .distance{font:italic clamp(18px,1.65vw,27px) Georgia,serif;color:#fff1df}
+#into-heart button{display:inline-flex;align-items:center;justify-content:center;gap:14px;background:#0a0909a6;border:1px solid #f7d8a99c;border-radius:50px;color:#fff6e8;padding:0 24px;height:53px;cursor:pointer;font:15px Arial,sans-serif;transition:background .3s}
+#into-heart button:hover{background:#774c29}
+#into-heart .start{margin:36px 0 13px}
+#into-heart .hint{font:12px Arial,sans-serif;color:#eee3d7;letter-spacing:.04em}
+#into-heart .credit,#into-heart .down{position:absolute;bottom:max(28px,env(safe-area-inset-bottom));line-height:24px}
+#into-heart .credit{left:6vw;color:#dfd3c4;font-size:13px}
+#into-heart .down{right:6vw;padding:10px 0;margin-bottom:-10px}
+#into-heart video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:black;opacity:0;visibility:hidden;transition:opacity .55s;z-index:1}
+#into-heart .exit{position:absolute;top:max(18px,env(safe-area-inset-top));right:4vw;z-index:2;height:44px;padding:0 16px}
+#into-heart [hidden]{display:none!important}
+#into-heart.active video{opacity:1;visibility:visible}
+#into-heart.active .sky{animation-play-state:paused}
+body:has(#into-heart.active) #opening-header{visibility:hidden!important}
+#into-heart .notice{position:absolute;left:50%;top:44%;transform:translateX(-50%);z-index:3;color:white;background:#000a;border-radius:12px;padding:10px}
+#into-heart .notice:empty{display:none}
+@media(max-width:680px){
+#into-heart .copy{margin-top:12vh}
+#into-heart h1{font-size:12vw}
+#into-heart:before{background:linear-gradient(#050608bb,transparent 28%,#02030889 47%,#020305cc 80%,#030406)}
+#into-heart .credit{bottom:83px;font-size:12px}
+#into-heart .down{left:6vw;right:auto}
+#into-heart .tag{font-size:10px}
+}
+@media(max-height:520px) and (orientation:landscape){
+#into-heart{min-height:350px}
+#into-heart h1{font-size:42px;margin:6px 0}
+#into-heart .start{margin:12px 0 6px;height:44px}
+#into-heart .credit,#into-heart .down{bottom:12px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){#into-heart .sky{animation:none}#into-heart video{transition:none}}
+</style>
+<section id="into-heart" class="qt-dark-zone" aria-label="Into the Heart">
+<div class="sky"></div>
+<div class="copy">
+<div class="tag">IC 1805 &nbsp; / &nbsp; Cassiopeia</div>
+<h1>Into the <em>Heart</em></h1>
+<div class="distance">7,500 light-years from home.</div>
+<button type="button" class="start"><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path fill="#ffdb9e" d="M1 1L13 8 1 15Z"/></svg>Begin immersive flight</button>
+<div class="hint">01:04 &nbsp; · &nbsp; Headphones recommended</div>
+</div>
+<div class="credit" translate="no">Music &nbsp;·&nbsp; Ryan Taubert — <i>Bayt Lahm</i></div>
+<a class="down" href="#opening-cinema">Explore the universe &nbsp; ↓</a>
+<video playsinline controls preload="none" aria-label="Into the Heart — immersive flight"></video>
+<button type="button" hidden class="exit">× &nbsp; Close</button>
+<div class="notice" role="status"></div>
+</section>
+<script>
+(()=>{
+const stage=document.getElementById('into-heart'), get=s=>stage.querySelector(s);
+const film=get('video'),start=get('.start'),close=get('.exit'),notice=get('.notice');
+const hd='assets/films/Into-the-Heart-4K.mp4',small='assets/films/flight-mobile.mp4';
+let active=false,low=false,attempt=0;
+function finish(next=false,message=''){
+ if(!active)return;
+ active=false;attempt++;film.pause();
+ stage.classList.remove('active');close.hidden=true;
+ get('.copy').inert=get('.down').inert=false;
+ notice.textContent=message;
+ if(next){
+ const target=document.getElementById('opening-cinema');
+ target.tabIndex=-1;target.focus({preventScroll:true});
+ target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
+ }else if(stage.getBoundingClientRect().bottom>innerHeight*.6)start.focus({preventScroll:true});
+}
+function launch(useSmall){
+ low=useSmall;
+ const id=++attempt;
+ notice.textContent='Loading…';
+ film.src=low?small:hd;
+ film.play().catch(e=>{
+ if(!active||id!==attempt)return;
+ if(e.name==='NotAllowedError'){notice.textContent='Press play to continue';return}
+ if(!low)launch(true);else finish(false,'Film unavailable. Please try again.');
+ });
+}
+start.onclick=()=>{
+ active=true;stage.scrollIntoView({behavior:'instant'});
+ stage.classList.add('active');close.hidden=false;
+ get('.copy').inert=get('.down').inert=true;close.focus({preventScroll:true});
+ launch(Boolean(navigator.connection?.saveData)||hd===small);
+};
+film.onplaying=()=>notice.textContent='';
+film.onended=()=>finish(true);
+film.onerror=()=>{if(active){if(!low)launch(true);else finish(false,'Film unavailable. Please try again.')}};
+close.onclick=()=>finish();
+document.addEventListener('keydown',e=>{if(active&&e.key==='Escape'&&!document.fullscreenElement)finish()});
+document.addEventListener('visibilitychange',()=>{if(active&&document.hidden)film.pause()});
+new IntersectionObserver(([entry])=>{if(active&&entry.intersectionRatio<.42&&!document.fullscreenElement&&!film.webkitDisplayingFullscreen)finish()},{threshold:[.42]}).observe(stage);
+})();
+</script>
+<section id="opening-cinema" class="qt-dark-zone" aria-label="Cosmic Ocean Portal opening film">
 <figure class="opening-frame"><video id="opening-film" data-desktop-src="assets/films/cosmic-ocean-portal.mp4" data-mobile-src="assets/films/cosmic-ocean-reflection-mobile.mp4" width="910" height="512" autoplay muted loop playsinline preload="metadata" poster="opening-preview.jpg" aria-label="Trisseract — Cosmic Ocean Portal"></video></figure>
 <div class="opening-bottom"><p class="opening-credit"><strong>Trisseract · Cosmic Ocean Portal</strong>Video &amp; music: <a href="https://www.youtube.com/@TheAmbientLuminary" target="_blank" rel="noopener">The Ambient Luminary</a> · <a href="https://www.youtube.com/watch?v=4IyrGMrPM2g" target="_blank" rel="noopener">Watch the original on YouTube</a></p><div class="opening-actions"><button id="opening-play" type="button" aria-controls="opening-film">Play</button><button id="opening-sound" type="button" aria-pressed="false">Sound on</button><a class="opening-skip" href="#black-hole"><span data-opening-skip>Explore the black hole</span><svg width="16" height="22" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1v18M2 13l6 6 6-6"/></svg></a></div></div><p id="opening-status" class="opening-status" role="status"></p></section><section id="black-hole" class="hero" aria-label="Interactive black hole"><canvas id="space" role="img" aria-label="Animated artistic black hole with a flowing golden accretion disk and star field"></canvas><div id="fallback" hidden>This browser cannot display the interactive scene. Please open this file in a browser with WebGL enabled.</div><div class="hero-heading"><div class="intro"><p class="eyebrow">Beyond the visible</p><h1><span>QARA QURDIM</span></h1><p class="cyrillic" lang="kaa">Қара қурдым</p></div><div class="hero-entry"><button id="immersive-open" type="button">Explore the black hole</button></div></div><div class="immersive-bar"><button id="immersive-close" type="button">Exit exploration</button><button id="immersive-pause" type="button">Pause motion</button></div><div class="caption"><strong>The edge of light</strong><p>A journey into the darkness<br>that shapes the universe.</p></div><div class="indicator">01 / BLACK HOLE<b>AN ARTISTIC EXPLORATION</b></div><div class="controls"><div class="control"><label for="angle">Viewing angle <output id="angle-value">10°</output></label><input id="angle" type="range" min="3" max="55" value="10"></div><div class="control"><label for="zoom">Zoom <output id="zoom-value">1.0×</output></label><input id="zoom" type="range" min="70" max="140" value="100"></div><div class="control quality"><label for="quality">Detail</label><select id="quality"><option value="low">Low · faster</option><option value="balanced" selected>Balanced</option><option value="high">High</option></select></div><div class="actions"><button id="pause" type="button" aria-pressed="false">Pause motion</button><button id="reset" type="button">Reset</button></div></div><div class="soundbar"><button id="sound" type="button" aria-pressed="false">Music off</button><div class="control"><label for="volume">Volume <output id="volume-value">35%</output></label><input id="volume" type="range" min="0" max="100" value="35"></div><span id="audio-status" role="status">Exploring The Universe</span></div></section>
 <div id="cosmic-corridor-backdrop" aria-hidden="true"></div><section id="qq-field" class="qt-dark-zone" aria-label="IC 1805">
