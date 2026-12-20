@@ -88,6 +88,9 @@
 #heart-at-home .hh-bar button:nth-child(3):before{background:linear-gradient(125deg,#ff7379,#46ddd8)}
 #heart-at-home .hh-bar button:is(:hover,[aria-pressed=true]){color:#15110c;background:#ebc99f}
 #heart-at-home .hh-note{color:#c1c8cc;font-size:14px;text-align:center;margin:10px auto 0}
+#heart-at-home .hh-film{margin:clamp(36px,5vw,68px) 0 0;border-top:1px solid #ffffff30;padding-top:24px}
+#heart-at-home .hh-film figcaption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;margin:0 0 16px;color:inherit;font:400 clamp(28px,3.4vw,48px)/1.15 Georgia,serif;letter-spacing:-.03em}
+#heart-at-home .hh-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:6px}
 #heart-at-home .hh-story{display:grid;grid-template-columns:34% 1fr;gap:7%;align-items:center;margin:clamp(40px,6vw,82px) auto 0;max-width:980px}
 #heart-at-home .hh-story p{font:400 clamp(21px,2.25vw,32px)/1.4 Georgia,serif;margin:16px 0}
 #heart-at-home .hh-kit{margin-top:24px;padding-top:18px;border-top:1px solid #ffffff30;color:#c1c8cc;font-size:15px;line-height:1.9}
@@ -109,6 +112,10 @@
 </div>
 <div class="hh-bar"><button type="button">01</button><button type="button">02</button><button type="button">03</button><button type="button">Compare</button></div>
 <div class="hh-note" id="hh-tip">Drag either divider to compare the three edits, or select a number to see one in full.</div>
+<figure class="hh-film">
+<figcaption><span id="hh-film-title" lang="en">Into the Heart</span><small>Full HD &nbsp; / &nbsp; 00:48</small></figcaption>
+<video aria-labelledby="hh-film-title" controls playsinline preload="none" width="1920" height="1080" poster="assets/films/into-the-heart.webp" src="assets/films/Into-the-Heart-1080p.mp4"><a href="assets/films/Into-the-Heart-1080p.mp4">Into the Heart · MP4</a></video>
+</figure>
 <div class="hh-story"><img loading="lazy" width="1152" height="1536" src="assets/gallery/ic1805-yard.webp" alt="Quattro 150P">
 <div><small>Netherlands</small><p>A few stars above the fence, a red tripod by the open door. Fifty minutes of light through the Quattro filled the gaps with blue and gold.</p>— I. Urazov
 <div class="hh-kit">Backyard Universe Carbon Quattro 150P<br>Askar Colour Magic D1 &nbsp; · &nbsp; 5 × 300 s<br>Askar Colour Magic D2 &nbsp; · &nbsp; 5 × 300 s</div></div></div>
