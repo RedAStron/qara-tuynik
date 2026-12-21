@@ -11,7 +11,7 @@
 .nebula-heading h2{font-size:clamp(32px,5vw,60px)}
 .nebula-credit{font-size:14px;color:#aaa29b;line-height:1.7;text-align:right}
 .nebula-player{margin:0;background:#090a0d;border:1px solid #ffffff20;border-radius:8px;overflow:hidden}
-.nebula-player video{display:block;width:100%;max-height:78svh;aspect-ratio:766/512;object-fit:contain;background:#050608}
+.nebula-player video{display:block;width:100%;max-height:78svh;aspect-ratio:910/512;object-fit:contain;background:#050608}
 .nebula-player figcaption{padding:18px 22px;font-size:14px;color:#b7aca1;line-height:1.6;border-top:1px solid #ffffff16}
 .nebula-note{font-size:14px;color:#99948e;line-height:1.7;margin-top:16px}
 @media(max-width:650px){.nebula{padding:55px 6vw 10px}.nebula-heading{display:block}.nebula-credit{text-align:left;margin:18px 0 0}.nebula-player figcaption{padding:14px}.nebula-player video{max-height:none}}
@@ -354,11 +354,11 @@ Your browser cannot play this film. <a href="assets/astro-collection.mp4">Downlo
 <section class="nebula" id="heart-nebula" aria-labelledby="nebula-title">
 <div class="nebula-heading"><div><p class="eyebrow">Through my telescope</p><h2 id="nebula-title">The Heart Nebula</h2></div><p class="nebula-credit">Astrophotography by I. Urazov<br>A slow journey through the stars</p></div>
 <figure class="nebula-player">
-<video id="nebula-video" controls loop playsinline preload="none" poster="assets/heart-nebula-sound-poster.jpg" aria-label="Heart Nebula astrophotography with sound" aria-describedby="nebula-description">
-<source src="assets/heart-nebula-sound.mp4" type="video/mp4">
-Your browser cannot play this video. <a href="assets/heart-nebula-sound.mp4">Download the Heart Nebula video</a>.
+<video id="nebula-video" width="910" height="512" style="aspect-ratio:910/512;height:auto;object-fit:contain" controls loop playsinline preload="none" poster="assets/films/heart-flight-64s.jpg" aria-label="Heart Nebula astrophotography with sound" aria-describedby="nebula-description">
+<source src="assets/films/heart-flight-64s.mp4" type="video/mp4">
+Your browser cannot play this video. <a href="assets/films/heart-flight-64s.mp4">Download the Heart Nebula video</a>.
 </video>
-<figcaption id="nebula-description">Golden clouds and dark dust, drifting across a field of stars. Press play to explore.<span class="film-meta" translate="no" style="display:block;margin-top:16px;white-space:normal;line-height:1.7">00:28 &nbsp; / &nbsp; CHRIS METCALFE — LOST IN PARADISE</span></figcaption>
+<figcaption id="nebula-description">Golden clouds and dark dust, drifting across a field of stars. Press play to explore.<span class="film-meta" translate="no" style="display:block;margin-top:16px;white-space:normal;line-height:1.7">01:04 &nbsp; / &nbsp; CHRIS METCALFE — LOST IN PARADISE</span></figcaption>
 </figure>
 <p class="nebula-note">Play with sound · Use the player's controls to pause or enter fullscreen. Background music pauses while this video plays.</p>
 <p id="video-status" class="nebula-note" role="status"></p>
@@ -483,7 +483,7 @@ new MutationObserver(()=>{byId('immersive-pause').textContent=byId('pause').text
   });
   const source = nebulaVideo.querySelector('source');
   source.addEventListener('error', () => {
-    $('video-status').textContent = 'Video unavailable. Upload assets/heart-nebula-sound.mp4 alongside this page.';
+    $('video-status').textContent = 'Video unavailable. Upload assets/films/heart-flight-64s.mp4 alongside this page.';
   });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) nebulaVideo.pause();
