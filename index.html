@@ -179,6 +179,26 @@
 #qq-pair p{margin:18px auto 0;text-align:center;color:#c5bdb4;font-size:15px}
 @media(max-width:620px){#qq-pair button{flex-direction:column;flex:1;gap:4px;padding:9px 4px;font-size:14px;border-radius:12px}#qq-pair .pair-choices{gap:5px;margin-top:12px}#qq-pair .pair-frame span{top:6px;right:6px;width:30px;line-height:30px;font-size:17px}}
 @media(prefers-reduced-motion:reduce){#qq-pair img{transition:none}}
+
+#qq-trunk{background:#08090b;color:#f7f0e5;position:relative;z-index:1;padding:clamp(44px,6vw,90px) 5vw 0;font:16px/1.5 Arial,sans-serif}
+#qq-trunk div{max-width:1320px;margin:auto}
+#qq-trunk h2{font:400 clamp(36px,5.6vw,84px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:10px 0 24px;color:inherit}
+#qq-trunk small,#qq-pair .hs-film small{color:#e4b587;font:12px monospace;letter-spacing:.14em}
+#qq-trunk img{width:100%;height:auto;display:block;border-radius:6px}
+#qq-trunk p{color:#c5bdb4;margin:14px 0 0;text-align:center;line-height:1.55}
+#qq-trunk a{color:#edc89e;text-underline-offset:5px}
+#qq-pair .pair-frame{--edge:0%;touch-action:pan-y pinch-zoom;cursor:ew-resize;user-select:none}
+#qq-pair .hs-mask{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--edge)) 0 0)}
+#qq-pair .pair-frame img{pointer-events:none}
+#qq-pair .pair-frame:after{content:'';position:absolute;left:var(--edge);top:0;bottom:0;width:1px;background:#ffe0ac;pointer-events:none}
+#qq-pair .pair-frame[data-full]:after{display:none}
+#qq-pair .pair-frame a{position:absolute;right:0;top:0;width:54px;height:54px;z-index:2}
+#qq-pair .hs-range{display:flex;align-items:center;gap:12px;margin:6px auto 0;max-width:700px}
+#qq-pair .hs-range input{min-width:0;width:100%;height:44px;margin:0;accent-color:#e8bc83;cursor:ew-resize}
+#qq-pair .hs-range button{flex:none;padding:8px 14px;font-size:14px}
+#qq-pair .hs-film{max-width:1000px;margin:clamp(42px,6vw,80px) auto 0}
+#qq-pair .hs-film figcaption{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;font:400 clamp(24px,3vw,40px) Georgia,serif;gap:12px}
+#qq-pair .hs-film video{width:100%;height:auto;display:block;aspect-ratio:910/512;border-radius:6px;background:black}
 </style></head><body>
 <header id="opening-header"><a href="#" class="brand" aria-label="Qara Qurdım home"><i aria-hidden="true"></i>QARA QURDIM</a><nav class="site-nav" aria-label="Main navigation"><a href="#journal" data-j="journal">Journal</a><a href="#gallery">Photographs</a><a href="collection.html?v=20261203-rebrand1">Explore the collection</a><a href="#collection">Films</a><a href="#observer">About me</a></nav></header>
 <main><style>
@@ -285,18 +305,29 @@ new IntersectionObserver(([entry])=>{if(active&&entry.intersectionRatio<.42&&!do
 <section id="opening-cinema" class="qt-dark-zone" aria-label="Cosmic Ocean Portal opening film">
 <figure class="opening-frame"><video id="opening-film" data-desktop-src="assets/films/cosmic-ocean-portal.mp4" data-mobile-src="assets/films/cosmic-ocean-reflection-mobile.mp4" width="910" height="512" autoplay muted loop playsinline preload="metadata" poster="opening-preview.jpg" aria-label="Trisseract — Cosmic Ocean Portal"></video></figure>
 <div class="opening-bottom"><p class="opening-credit"><strong>Trisseract · Cosmic Ocean Portal</strong>Video &amp; music: <a href="https://www.youtube.com/@TheAmbientLuminary" target="_blank" rel="noopener">The Ambient Luminary</a> · <a href="https://www.youtube.com/watch?v=4IyrGMrPM2g" target="_blank" rel="noopener">Watch the original on YouTube</a></p><div class="opening-actions"><button id="opening-play" type="button" aria-controls="opening-film">Play</button><button id="opening-sound" type="button" aria-pressed="false">Sound on</button><a class="opening-skip" href="#black-hole"><span data-opening-skip>Explore the black hole</span><svg width="16" height="22" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1v18M2 13l6 6 6-6"/></svg></a></div></div><p id="opening-status" class="opening-status" role="status"></p></section><section id="black-hole" class="hero" aria-label="Interactive black hole"><canvas id="space" role="img" aria-label="Animated artistic black hole with a flowing golden accretion disk and star field"></canvas><div id="fallback" hidden>This browser cannot display the interactive scene. Please open this file in a browser with WebGL enabled.</div><div class="hero-heading"><div class="intro"><p class="eyebrow">Beyond the visible</p><h1><span>QARA QURDIM</span></h1><p class="cyrillic" lang="kaa">Қара қурдым</p></div><div class="hero-entry"><button id="immersive-open" type="button">Explore the black hole</button></div></div><div class="immersive-bar"><button id="immersive-close" type="button">Exit exploration</button><button id="immersive-pause" type="button">Pause motion</button></div><div class="caption"><strong>The edge of light</strong><p>A journey into the darkness<br>that shapes the universe.</p></div><div class="indicator">01 / BLACK HOLE<b>AN ARTISTIC EXPLORATION</b></div><div class="controls"><div class="control"><label for="angle">Viewing angle <output id="angle-value">10°</output></label><input id="angle" type="range" min="3" max="55" value="10"></div><div class="control"><label for="zoom">Zoom <output id="zoom-value">1.0×</output></label><input id="zoom" type="range" min="70" max="140" value="100"></div><div class="control quality"><label for="quality">Detail</label><select id="quality"><option value="low">Low · faster</option><option value="balanced" selected>Balanced</option><option value="high">High</option></select></div><div class="actions"><button id="pause" type="button" aria-pressed="false">Pause motion</button><button id="reset" type="button">Reset</button></div></div><div class="soundbar"><button id="sound" type="button" aria-pressed="false">Music off</button><div class="control"><label for="volume">Volume <output id="volume-value">35%</output></label><input id="volume" type="range" min="0" max="100" value="35"></div><span id="audio-status" role="status">Exploring The Universe</span></div></section>
-<div id="cosmic-corridor-backdrop" aria-hidden="true"></div><section id="qq-pair" data-j="qq-pair" class="qt-dark-zone" aria-labelledby="pair-title" data-part="0">
+<div id="cosmic-corridor-backdrop" aria-hidden="true"></div><section id="qq-trunk" data-j="qq-trunk" class="qt-dark-zone" aria-labelledby="trunk-title"><div>
+<small>IC 1396 &nbsp; / &nbsp; IC 1396A</small>
+<h2 id="trunk-title">The Elephant’s Trunk</h2>
+<a href="assets/gallery/ic1396-turquoise.webp" target="_blank" rel="noopener"><img src="assets/gallery/ic1396-turquoise.webp" loading="lazy" width="1536" height="990" alt="Elephant’s Trunk Nebula"></a>
+<p><span>A dark pillar rises from the copper rim into a sea of turquoise.</span> &nbsp; <a href="elephant-trunk.html?v=journey1">IC 1396 ↗</a></p>
+</div></section>
+<section id="qq-pair" data-j="qq-pair" class="qt-dark-zone" aria-labelledby="pair-title" data-part="0">
 <div class="pair-inner">
 <div class="pair-label">IC 1848 &nbsp; / &nbsp; IC 1805</div>
 <h2 id="pair-title">Heart &amp; Soul</h2>
-<a class="pair-frame" href="assets/gallery/heart-soul-amber.webp" target="_blank" rel="noopener">
-<img src="assets/gallery/heart-soul-amber.webp" width="1536" height="1027" loading="lazy" decoding="async" alt="The Soul Nebula on the left and the Heart Nebula on the right, with gold rims and turquoise centres."><span aria-hidden="true">↗</span></a>
+<div class="pair-frame" data-full>
+<img src="assets/gallery/heart-soul-ember.webp" width="1536" height="1027" loading="lazy" alt="Heart and Soul">
+<div class="hs-mask" aria-hidden="true"><img src="assets/gallery/heart-soul-amber.webp" width="1536" height="1027" loading="lazy" alt=""></div>
+<a href="assets/gallery/heart-soul-ember.webp" target="_blank" rel="noopener"><span aria-hidden="true">↗</span></a></div>
+<div class="hs-range"><button type="button" aria-pressed="true">Ember</button><input aria-label="Ember / Amber" type="range" min="0" max="100" value="0"><button type="button" aria-pressed="false">Amber</button></div>
 <div class="pair-choices">
 <button type="button" aria-pressed="false"><span>Soul</span><small>IC 1848</small></button>
 <button type="button" aria-pressed="true"><span>Both</span><small aria-hidden="true">← →</small></button>
 <button type="button" aria-pressed="false"><span>Heart</span><small>IC 1805</small></button>
 </div>
 <p aria-live="polite">Follow the faint trail of amber from the Soul on the left to the Heart on the right.</p>
+<figure class="hs-film"><figcaption><span id="hs-name">From Soul to Heart</span><small>01:30</small></figcaption>
+<video aria-labelledby="hs-name" controls playsinline preload="none" width="910" height="512" poster="assets/films/heart-soul-90s.jpg" src="assets/films/heart-soul-90s.mp4"></video></figure>
 </div>
 </section>
 <section id="qq-field" class="qt-dark-zone" aria-label="IC 1805">
@@ -750,7 +781,36 @@ plain.addEventListener('change',schedule);
 if(window.ResizeObserver)new ResizeObserver(schedule).observe(s);
 })();
 </script><script>(()=>{
- const root=document.getElementById('qq-pair'),buttons=[...root.querySelectorAll('button')];
+ const root=document.getElementById('qq-pair'),buttons=[...root.querySelectorAll('.pair-choices button')];
+
+ const trunk=document.getElementById('qq-trunk'),frame=root.querySelector('.pair-frame'),slider=root.querySelector('input'),[ember,amber]=root.querySelectorAll('.hs-range button'),film=root.querySelector('video');
+ const words={
+ en:['The Elephant’s Trunk','A dark pillar rises from the copper rim into a sea of turquoise.','From Soul to Heart'],
+ nl:['De Olifantenslurf','Een donkere zuil rijst uit de koperkleurige rand op in een zee van turkoois.','Van Ziel naar Hart'],
+ ru:['Хобот Слона','Тёмный столб поднимается от медного края в бирюзовое море.','От Души к Сердцу'],
+ uz:['Fil xartumi','Qoramtir ustun misrang chetdan feruza rang dengizga ko‘tariladi.','Ruhdan Yurakka'],
+ 'kaa-Latn':['Pildiń tumsıǵı','Qara baǵana mıs reńli shetten kógildir teńizge qaray kóteriledi.','Jannan Júrekke'],
+ 'kaa-Cyrl':['Пилдиң тумсығы','Қара бағана мыс реңли шеттен көгилдир теңизге қарай көтериледи.','Жаннан Жүрекке']
+ };
+ function split(x){
+  slider.value=x;
+  const n=Number(slider.value);
+  frame.style.setProperty('--edge',n+'%');
+  frame.toggleAttribute('data-full',n===0||n===100);
+  ember.setAttribute('aria-pressed',String(n===0));
+  amber.setAttribute('aria-pressed',String(n===100));
+  slider.setAttribute('aria-valuetext','Ember '+(100-n)+'%, Amber '+n+'%');
+  frame.querySelector('a').href=frame.querySelectorAll('img')[n>=50?1:0].src;
+ }
+ slider.oninput=()=>split(slider.value);
+ ember.onclick=()=>split(0);amber.onclick=()=>split(100);
+ function drag(e){const r=frame.getBoundingClientRect();split(Math.max(0,Math.min(100,Math.round((e.clientX-r.left)*100/r.width))))}
+ frame.onpointerdown=e=>{if(!e.isPrimary||e.button!==0||e.target.closest('a'))return;frame.setPointerCapture(e.pointerId);drag(e)};
+ frame.onpointermove=e=>{if(frame.hasPointerCapture(e.pointerId))drag(e)};
+ film.addEventListener('play',()=>{document.querySelectorAll('video,audio').forEach(m=>{if(m!==film&&!m.paused)m.pause()});window.qaraMusic?.pause()});
+ document.addEventListener('play',e=>{if(e.target!==film&&e.target.tagName==='VIDEO')film.pause()},true);
+ if('IntersectionObserver' in window)new IntersectionObserver(items=>{if(!items[0].isIntersecting)film.pause()}).observe(film);
+ split(0);
  const labels={
  en:['Heart & Soul','Soul','Both','Heart','Follow the faint trail of amber from the Soul on the left to the Heart on the right.','The Soul Nebula · IC 1848','The Heart Nebula · IC 1805','Open the full photograph'],
  nl:['Hart en Ziel','Ziel','Beide','Hart','Volg het zwakke amberkleurige spoor van de Zielnevel links naar de Hartnevel rechts.','De Zielnevel · IC 1848','De Hartnevel · IC 1805','Open de volledige foto'],
@@ -762,6 +822,11 @@ if(window.ResizeObserver)new ResizeObserver(schedule).observe(s);
  function draw(){
   const lang=document.getElementById('site-language')?.value||document.documentElement.lang;
   const t=labels[lang]||labels.en;
+  const w=words[lang]||words.en;
+  trunk.querySelector('h2').textContent=w[0];
+  trunk.querySelector('span').textContent=w[1];
+  trunk.querySelector('img').alt=w[0]+' · '+w[1];
+  root.querySelector('#hs-name').textContent=w[2];
   root.lang=labels[lang]?lang:'en';
   root.querySelector('h2').textContent=t[0];
   buttons.forEach((b,i)=>{
