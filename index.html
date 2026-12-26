@@ -200,6 +200,13 @@
 #qq-pair .hs-film figcaption{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;font:400 clamp(24px,3vw,40px) Georgia,serif;gap:12px}
 #qq-pair .hs-film video{width:100%;height:auto;display:block;aspect-ratio:910/512;border-radius:6px;background:black}
 </style><style>
+#cygnus .ng-film{margin:clamp(28px,4vw,60px) auto 0;width:100%;max-width:1120px}
+#cygnus .ng-film[hidden]{display:none!important}
+#cygnus .ng-film figcaption,#cygnus .ng-meta{display:flex;align-items:center;gap:14px}
+#cygnus .ng-film figcaption{justify-content:space-between;margin:0 0 12px;color:#f5e0c6;font:400 clamp(18px,2.4vw,32px)/1.2 Georgia,serif}
+#cygnus .ng-meta{font:13px monospace;color:#e4b587}
+#cygnus .ng-quality{padding:5px 14px;min-height:40px}
+#cygnus .ng-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:black;border-radius:8px;box-shadow:0 12px 40px #0006}
 #cygnus{background:#08090b;color:#faf3e9;position:relative;z-index:1;padding:clamp(36px,5vw,76px) 5vw 0;font:16px/1.4 Arial,sans-serif}
 #cygnus .cy-wrap{max-width:1320px;margin:auto}
 #cygnus [hidden]{display:none!important}
@@ -341,6 +348,10 @@ new IntersectionObserver(([entry])=>{if(active&&entry.intersectionRatio<.42&&!do
 <div class="cy-loop" hidden><img src="assets/gallery/cygnus-loop-gold.webp" alt="Cygnus Loop" loading="lazy"></div>
 </div>
 <div class="cy-tools"><button type="button"></button><button type="button"></button><button type="button"></button></div>
+<figure class="ng-film">
+<figcaption><span id="ng-label">NGC 7000</span><span class="ng-meta">01:30 <button type="button" class="ng-quality" aria-pressed="false">4K</button></span></figcaption>
+<video aria-labelledby="ng-label" playsinline controls preload="none" width="3840" height="2160" poster="assets/gallery/NGC7000_Stars.webp" src="assets/films/ngc7000-mobile.mp4"></video>
+</figure>
 </div></section>
 <script>
 (()=>{
@@ -353,6 +364,25 @@ uz:['Shimoliy Amerika tumanligi','Koinot olovi sohillari','Oqqush halqasi','Unut
 'kaa-Latn':['Arqa Amerika tumanlıǵı','Kosmos otınıń jaǵaları','Aqquw saqıynası','Umıtılǵan juldızdıń sońǵı nurı','Juldızlı','Salıstırıw ↔','Juldızsız','Tolıq','Joqarǵı doǵa','Tómengi jipler','Súwretti ashıw'],
 'kaa-Cyrl':['Арқа Америка туманлығы','Космос отының жағалары','Аққуў сақыйнасы','Умытылған жулдыздың соңғы нуры','Жулдызлы','Салыстырыў ↔','Жулдызсыз','Толық','Жоқарғы доға','Төменги жиплер','Сүўретти ашыў']
 };
+const panel=q('.ng-film'),movie=q('.ng-film video'),quality=q('.ng-quality');
+const mobile=movie.getAttribute('src'),high='assets/films/ngc7000-4k.mp4';
+let hd=false,seek=0,resume=false;
+function source(use4k){
+ if(movie.readyState){seek=movie.currentTime;resume=!movie.paused}
+ hd=use4k;
+ quality.setAttribute('aria-pressed',String(hd));
+ movie.src=hd?high:mobile;
+ movie.onloadedmetadata=()=>{if(seek>0&&seek<movie.duration)movie.currentTime=seek;seek=0;resume=false};
+ if(resume&&!panel.hidden)movie.play().catch(()=>{});
+}
+quality.onclick=()=>source(!hd);
+movie.onerror=()=>{if(hd){quality.disabled=true;source(false)}};
+if(window.matchMedia('(min-width: 1100px)').matches&&!navigator.connection?.saveData&&movie.canPlayType('video/mp4'))source(true);
+movie.addEventListener('play',()=>{
+ document.querySelectorAll('audio,video').forEach(m=>{if(m!==movie&&!m.paused)m.pause()});
+ window.qaraMusic?.pause();
+});
+document.addEventListener('play',e=>{if(e.target!==movie&&['VIDEO','AUDIO'].includes(e.target.tagName)&&!e.target.muted)movie.pause()},true);
 let loop=0,zoom=0;
 function draw(){
 const t=copy[document.getElementById('site-language')?.value||document.documentElement.lang]||copy.en,n=+range.value;
@@ -360,6 +390,9 @@ tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===loop)));
 tabs[1].querySelector('span').textContent=t[2];
 q('small').textContent=loop?'SH2-103  ·  '+t[2]:'NGC 7000  ·  '+t[0];
 q('h2').textContent=t[loop*2+1];
+panel.hidden=!!loop;
+if(loop){resume=false;movie.pause()}
+q('#ng-label').textContent=({'nl':'Vlucht door','ru':'Полёт сквозь','en':'Flight through'}[document.documentElement.lang]||'')+' NGC 7000';
 q('.cy-stars').hidden=!!loop;q('.cy-loop').hidden=!loop;
 range.setAttribute('aria-label',t[4]+' / '+t[6]);range.setAttribute('aria-valuetext',t[4]+' '+n+'%');
 q('.cy-stars').style.setProperty('--split',n+'%');
