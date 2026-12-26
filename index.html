@@ -233,7 +233,19 @@
 @media(prefers-reduced-motion:no-preference){#cygnus .cy-loop img{transition:transform 1s ease,transform-origin 1s ease}}
 @media(max-width:600px){#cygnus .cy-tools,#cygnus .cy-nav{gap:5px;font-size:12px}#cygnus .cy-tools button,#cygnus .cy-nav button{font-size:12px;padding:5px 8px;gap:5px}#cygnus .cy-nav img{width:32px;height:30px}#cygnus small{font-size:10px}#cygnus .cy-head{margin:18px 0 14px}}
 </style>
-</head><body>
+<style>#cygnus .cy-nav{flex-wrap:wrap}
+#cygnus .cy-sadr{aspect-ratio:1536/1027;overflow:hidden}
+#cygnus .cy-sadr img{transform-origin:0 0}
+#cygnus .cy-sadr[hidden]{display:none!important}
+#cygnus .cy-tools{flex-wrap:wrap}
+@media(prefers-reduced-motion:no-preference){#cygnus .cy-sadr img{transition:transform 1.65s cubic-bezier(.36,0,.14,1)}}
+@media(max-width:600px){
+#cygnus .cy-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#cygnus .cy-nav button{flex-direction:column;border-radius:12px;padding:4px 4px 8px;align-self:stretch}
+#cygnus .cy-nav button img{width:100%;height:12vw;border-radius:8px}
+#cygnus .cy-nav button span{text-align:center}
+}
+</style></head><body>
 <header id="opening-header"><a href="#" class="brand" aria-label="Qara Qurdım home"><i aria-hidden="true"></i>QARA QURDIM</a><nav class="site-nav" aria-label="Main navigation"><a href="#journal" data-j="journal">Journal</a><a href="#gallery">Photographs</a><a href="collection.html?v=20261203-rebrand1">Explore the collection</a><a href="#collection">Films</a><a href="#observer">About me</a></nav></header>
 <main><style>
 #into-heart{position:relative;isolation:isolate;overflow:hidden;height:100vh;height:100svh;min-height:520px;background:#030406;color:#fff7ec;font:14px Arial,sans-serif;display:flex;align-items:center;text-align:left}
@@ -341,10 +353,11 @@ new IntersectionObserver(([entry])=>{if(active&&entry.intersectionRatio<.42&&!do
 <div class="opening-bottom"><p class="opening-credit"><strong>Trisseract · Cosmic Ocean Portal</strong>Video &amp; music: <a href="https://www.youtube.com/@TheAmbientLuminary" target="_blank" rel="noopener">The Ambient Luminary</a> · <a href="https://www.youtube.com/watch?v=4IyrGMrPM2g" target="_blank" rel="noopener">Watch the original on YouTube</a></p><div class="opening-actions"><button id="opening-play" type="button" aria-controls="opening-film">Play</button><button id="opening-sound" type="button" aria-pressed="false">Sound on</button><a class="opening-skip" href="#black-hole"><span data-opening-skip>Explore the black hole</span><svg width="16" height="22" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1v18M2 13l6 6 6-6"/></svg></a></div></div><p id="opening-status" class="opening-status" role="status"></p></section><section id="black-hole" class="hero" aria-label="Interactive black hole"><canvas id="space" role="img" aria-label="Animated artistic black hole with a flowing golden accretion disk and star field"></canvas><div id="fallback" hidden>This browser cannot display the interactive scene. Please open this file in a browser with WebGL enabled.</div><div class="hero-heading"><div class="intro"><p class="eyebrow">Beyond the visible</p><h1><span>QARA QURDIM</span></h1><p class="cyrillic" lang="kaa">Қара қурдым</p></div><div class="hero-entry"><button id="immersive-open" type="button">Explore the black hole</button></div></div><div class="immersive-bar"><button id="immersive-close" type="button">Exit exploration</button><button id="immersive-pause" type="button">Pause motion</button></div><div class="caption"><strong>The edge of light</strong><p>A journey into the darkness<br>that shapes the universe.</p></div><div class="indicator">01 / BLACK HOLE<b>AN ARTISTIC EXPLORATION</b></div><div class="controls"><div class="control"><label for="angle">Viewing angle <output id="angle-value">10°</output></label><input id="angle" type="range" min="3" max="55" value="10"></div><div class="control"><label for="zoom">Zoom <output id="zoom-value">1.0×</output></label><input id="zoom" type="range" min="70" max="140" value="100"></div><div class="control quality"><label for="quality">Detail</label><select id="quality"><option value="low">Low · faster</option><option value="balanced" selected>Balanced</option><option value="high">High</option></select></div><div class="actions"><button id="pause" type="button" aria-pressed="false">Pause motion</button><button id="reset" type="button">Reset</button></div></div><div class="soundbar"><button id="sound" type="button" aria-pressed="false">Music off</button><div class="control"><label for="volume">Volume <output id="volume-value">35%</output></label><input id="volume" type="range" min="0" max="100" value="35"></div><span id="audio-status" role="status">Exploring The Universe</span></div></section>
 <div id="cosmic-corridor-backdrop" aria-hidden="true"></div><section id="cygnus" class="qt-dark-zone" aria-labelledby="cy-title">
 <div class="cy-wrap">
-<div class="cy-nav"><button type="button" aria-pressed="true"><img src="assets/gallery/NGC7000_Stars.webp" alt="" loading="lazy"><span>NGC 7000</span></button><button type="button" aria-pressed="false"><img src="assets/gallery/cygnus-loop-gold.webp" alt="" loading="lazy"><span>Cygnus Loop</span></button></div>
+<div class="cy-nav"><button type="button" aria-pressed="true"><img src="assets/gallery/NGC7000_Stars.webp" alt="" loading="lazy"><span>NGC 7000</span></button><button type="button" aria-pressed="false"><img src="assets/gallery/cygnus-loop-gold.webp" alt="" loading="lazy"><span>Cygnus Loop</span></button><button type="button" aria-pressed="false"><img src="assets/gallery/sadr-region.webp" alt="" loading="lazy"><span>Sadr</span></button></div>
 <div class="cy-head"><div><small></small><h2 id="cy-title" aria-live="polite"></h2></div><a target="_blank" rel="noopener">↗</a></div>
 <div class="cy-view">
 <div class="cy-stars"><img src="assets/gallery/NGC7000_Starless.webp" alt="" loading="lazy"><img src="assets/gallery/NGC7000_Stars.webp" alt="NGC 7000" loading="lazy"><i aria-hidden="true"></i><input type="range" min="0" max="100" value="100" aria-label="Stars"></div>
+<div class="cy-sadr" hidden><img src="assets/gallery/sadr-region.webp" width="1536" height="1027" alt="Sadr · IC 1318 · NGC 6888" loading="lazy"></div>
 <div class="cy-loop" hidden><img src="assets/gallery/cygnus-loop-gold.webp" alt="Cygnus Loop" loading="lazy"></div>
 </div>
 <div class="cy-tools"><button type="button"></button><button type="button"></button><button type="button"></button></div>
@@ -383,29 +396,45 @@ movie.addEventListener('play',()=>{
  window.qaraMusic?.pause();
 });
 document.addEventListener('play',e=>{if(e.target!==movie&&['VIDEO','AUDIO'].includes(e.target.tagName)&&!e.target.muted)movie.pause()},true);
-let loop=0,zoom=0;
+const sadrText={
+en:['Sadr','The Burning Heart of Cygnus','Full field','Crescent Nebula','Golden ridges'],
+nl:['Sadr','Het vurige hart van de Zwaan','Overzicht','Sikkelnevel','Gouden randen'],
+ru:['Садр','Пылающее сердце Лебедя','Весь кадр','Туманность Полумесяц','Золотые гребни'],
+uz:['Sadr','Oqqushning olovli yuragi','To‘liq ko‘rinish','Hilol tumanligi','Oltin qirralar'],
+'kaa-Latn':['Sadr','Aqquwdıń jalınlı júregi','Tolıq kórinis','Ayshıq tumanlıǵı','Altın qırlar'],
+'kaa-Cyrl':['Садр','Аққудың жалынлы жүреги','Толық көринис','Айшық туманлығы','Алтын қырлар']
+};
+const sadr=q('.cy-sadr img');
+let loop=location.hash==='#sadr'?2:0,zoom=0;
 function draw(){
 const t=copy[document.getElementById('site-language')?.value||document.documentElement.lang]||copy.en,n=+range.value;
+const sd=sadrText[document.getElementById('site-language')?.value||document.documentElement.lang]||sadrText.en;
+tabs[2].querySelector('span').textContent=sd[0];
+q('.cy-sadr').hidden=loop!==2;
+sadr.style.transform=loop===2?['none','translate(-2%, -300%) scale(4)','translate(-81%, -4%) scale(2.4)'][zoom]:'none';
 tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===loop)));
 tabs[1].querySelector('span').textContent=t[2];
-q('small').textContent=loop?'SH2-103  ·  '+t[2]:'NGC 7000  ·  '+t[0];
-q('h2').textContent=t[loop*2+1];
+q('small').textContent=loop===2?sd[0]+' · IC 1318 / NGC 6888':loop?'SH2-103  ·  '+t[2]:'NGC 7000  ·  '+t[0];
+q('h2').textContent=loop===2?sd[1]:t[loop*2+1];
 panel.hidden=!!loop;
 if(loop){resume=false;movie.pause()}
 q('#ng-label').textContent=({'nl':'Vlucht door','ru':'Полёт сквозь','en':'Flight through'}[document.documentElement.lang]||'')+' NGC 7000';
-q('.cy-stars').hidden=!!loop;q('.cy-loop').hidden=!loop;
+q('.cy-stars').hidden=!!loop;q('.cy-loop').hidden=loop!==1;
 range.setAttribute('aria-label',t[4]+' / '+t[6]);range.setAttribute('aria-valuetext',t[4]+' '+n+'%');
 q('.cy-stars').style.setProperty('--split',n+'%');
 q('i').hidden=n===0||n===100;
-q('a').href=loop?photo.src:q(n===0?'.cy-stars img':'.cy-stars img:nth-child(2)').src;
-q('a').setAttribute('aria-label',t[10]+' · '+(loop?t[2]:t[n===0?6:4]));
+q('a').href=loop===2?sadr.src:loop?photo.src:q(n===0?'.cy-stars img':'.cy-stars img:nth-child(2)').src;
+q('a').setAttribute('aria-label',t[10]+' · '+(loop===2?sd[0]:loop?t[2]:t[n===0?6:4]));
 photo.style.transformOrigin=['center','70% 0%','50% 80%'][zoom];
 photo.style.transform=zoom?'scale(2.15)':'none';
-controls.forEach((b,i)=>{b.textContent=t[(loop?7:4)+i];b.setAttribute('aria-pressed',String(i===(loop?zoom:n===100?0:n===0?2:1)))});
+controls.forEach((b,i)=>{b.textContent=loop===2?sd[i+2]:t[(loop?7:4)+i];b.setAttribute('aria-pressed',String(i===(loop?zoom:n===100?0:n===0?2:1)))});
 }
 tabs.forEach((b,i)=>b.onclick=()=>{loop=i;zoom=0;draw()});
 controls.forEach((b,i)=>b.onclick=()=>{if(loop)zoom=i;else range.value=[100,50,0][i];draw()});
 range.oninput=draw;
+function openSadr(){if(location.hash==='#sadr'){loop=2;zoom=0;draw();root.scrollIntoView({block:'start'})}}
+window.addEventListener('hashchange',openSadr);
+if(location.hash==='#sadr')window.addEventListener('load',openSadr,{once:true});
 document.addEventListener('change',e=>{if(e.target.id==='site-language')draw()});
 new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});draw();
 })();
