@@ -365,6 +365,10 @@ new IntersectionObserver(([entry])=>{if(active&&entry.intersectionRatio<.42&&!do
 <figcaption><span id="ng-label">NGC 7000</span><span class="ng-meta">01:30 <button type="button" class="ng-quality" aria-pressed="false">4K</button></span></figcaption>
 <video aria-labelledby="ng-label" playsinline controls preload="none" width="3840" height="2160" poster="assets/gallery/NGC7000_Stars.webp" src="assets/films/ngc7000-mobile.mp4"></video>
 </figure>
+<figure class="ng-film" id="sadr-film" style="scroll-margin-top:90px" hidden>
+<figcaption><span id="sadr-label">Sadr — Into the Core</span><span class="ng-meta">01:26</span></figcaption>
+<video aria-labelledby="sadr-label" playsinline controls preload="none" width="910" height="512" poster="assets/gallery/sadr-region.webp" src="assets/films/sadr-flight.mp4"></video>
+</figure>
 </div></section>
 <script>
 (()=>{
@@ -396,6 +400,13 @@ movie.addEventListener('play',()=>{
  window.qaraMusic?.pause();
 });
 document.addEventListener('play',e=>{if(e.target!==movie&&['VIDEO','AUDIO'].includes(e.target.tagName)&&!e.target.muted)movie.pause()},true);
+const sf=q('#sadr-film'),sv=q('#sadr-film video');
+sv.addEventListener('play',()=>{
+ document.querySelectorAll('audio,video').forEach(m=>{if(m!==sv&&!m.paused)m.pause()});
+ window.qaraMusic?.pause();
+});
+document.addEventListener('play',e=>{if(e.target!==sv&&['VIDEO','AUDIO'].includes(e.target.tagName)&&!e.target.muted)sv.pause()},true);
+const isSadr=()=>['#sadr','#sadr-film'].includes(location.hash);
 const sadrText={
 en:['Sadr','The Burning Heart of Cygnus','Full field','Crescent Nebula','Golden ridges'],
 nl:['Sadr','Het vurige hart van de Zwaan','Overzicht','Sikkelnevel','Gouden randen'],
@@ -405,7 +416,7 @@ uz:['Sadr','Oqqushning olovli yuragi','To‘liq ko‘rinish','Hilol tumanligi','
 'kaa-Cyrl':['Садр','Аққудың жалынлы жүреги','Толық көринис','Айшық туманлығы','Алтын қырлар']
 };
 const sadr=q('.cy-sadr img');
-let loop=location.hash==='#sadr'?2:0,zoom=0;
+let loop=isSadr()?2:0,zoom=0;
 function draw(){
 const t=copy[document.getElementById('site-language')?.value||document.documentElement.lang]||copy.en,n=+range.value;
 const sd=sadrText[document.getElementById('site-language')?.value||document.documentElement.lang]||sadrText.en;
@@ -417,6 +428,10 @@ tabs[1].querySelector('span').textContent=t[2];
 q('small').textContent=loop===2?sd[0]+' · IC 1318 / NGC 6888':loop?'SH2-103  ·  '+t[2]:'NGC 7000  ·  '+t[0];
 q('h2').textContent=loop===2?sd[1]:t[loop*2+1];
 panel.hidden=!!loop;
+sf.hidden=loop!==2;
+if(sf.hidden&&!sv.paused)sv.pause();
+const lang=document.getElementById('site-language')?.value||document.documentElement.lang;
+q('#sadr-label').textContent=sd[0]+' — '+({nl:'Naar de kern',ru:'К самому сердцу',uz:'Markaz sari','kaa-Latn':'Orayǵa qaray','kaa-Cyrl':'Орайға қарай'}[lang]||'Into the Core');
 if(loop){resume=false;movie.pause()}
 q('#ng-label').textContent=({'nl':'Vlucht door','ru':'Полёт сквозь','en':'Flight through'}[document.documentElement.lang]||'')+' NGC 7000';
 q('.cy-stars').hidden=!!loop;q('.cy-loop').hidden=loop!==1;
@@ -432,9 +447,9 @@ controls.forEach((b,i)=>{b.textContent=loop===2?sd[i+2]:t[(loop?7:4)+i];b.setAtt
 tabs.forEach((b,i)=>b.onclick=()=>{loop=i;zoom=0;draw()});
 controls.forEach((b,i)=>b.onclick=()=>{if(loop)zoom=i;else range.value=[100,50,0][i];draw()});
 range.oninput=draw;
-function openSadr(){if(location.hash==='#sadr'){loop=2;zoom=0;draw();root.scrollIntoView({block:'start'})}}
+function openSadr(){if(isSadr()){loop=2;zoom=0;draw();(location.hash==='#sadr-film'?sf:root).scrollIntoView({block:'start'})}}
 window.addEventListener('hashchange',openSadr);
-if(location.hash==='#sadr')window.addEventListener('load',openSadr,{once:true});
+if(isSadr())window.addEventListener('load',openSadr,{once:true});
 document.addEventListener('change',e=>{if(e.target.id==='site-language')draw()});
 new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});draw();
 })();
