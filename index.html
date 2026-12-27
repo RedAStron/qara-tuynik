@@ -351,7 +351,83 @@ new IntersectionObserver(([entry])=>{if(active&&entry.intersectionRatio<.42&&!do
 <section id="opening-cinema" class="qt-dark-zone" aria-label="Cosmic Ocean Portal opening film">
 <figure class="opening-frame"><video id="opening-film" data-desktop-src="assets/films/cosmic-ocean-portal.mp4" data-mobile-src="assets/films/cosmic-ocean-reflection-mobile.mp4" width="910" height="512" autoplay muted loop playsinline preload="metadata" poster="opening-preview.jpg" aria-label="Trisseract — Cosmic Ocean Portal"></video></figure>
 <div class="opening-bottom"><p class="opening-credit"><strong>Trisseract · Cosmic Ocean Portal</strong>Video &amp; music: <a href="https://www.youtube.com/@TheAmbientLuminary" target="_blank" rel="noopener">The Ambient Luminary</a> · <a href="https://www.youtube.com/watch?v=4IyrGMrPM2g" target="_blank" rel="noopener">Watch the original on YouTube</a></p><div class="opening-actions"><button id="opening-play" type="button" aria-controls="opening-film">Play</button><button id="opening-sound" type="button" aria-pressed="false">Sound on</button><a class="opening-skip" href="#black-hole"><span data-opening-skip>Explore the black hole</span><svg width="16" height="22" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1v18M2 13l6 6 6-6"/></svg></a></div></div><p id="opening-status" class="opening-status" role="status"></p></section><section id="black-hole" class="hero" aria-label="Interactive black hole"><canvas id="space" role="img" aria-label="Animated artistic black hole with a flowing golden accretion disk and star field"></canvas><div id="fallback" hidden>This browser cannot display the interactive scene. Please open this file in a browser with WebGL enabled.</div><div class="hero-heading"><div class="intro"><p class="eyebrow">Beyond the visible</p><h1><span>QARA QURDIM</span></h1><p class="cyrillic" lang="kaa">Қара қурдым</p></div><div class="hero-entry"><button id="immersive-open" type="button">Explore the black hole</button></div></div><div class="immersive-bar"><button id="immersive-close" type="button">Exit exploration</button><button id="immersive-pause" type="button">Pause motion</button></div><div class="caption"><strong>The edge of light</strong><p>A journey into the darkness<br>that shapes the universe.</p></div><div class="indicator">01 / BLACK HOLE<b>AN ARTISTIC EXPLORATION</b></div><div class="controls"><div class="control"><label for="angle">Viewing angle <output id="angle-value">10°</output></label><input id="angle" type="range" min="3" max="55" value="10"></div><div class="control"><label for="zoom">Zoom <output id="zoom-value">1.0×</output></label><input id="zoom" type="range" min="70" max="140" value="100"></div><div class="control quality"><label for="quality">Detail</label><select id="quality"><option value="low">Low · faster</option><option value="balanced" selected>Balanced</option><option value="high">High</option></select></div><div class="actions"><button id="pause" type="button" aria-pressed="false">Pause motion</button><button id="reset" type="button">Reset</button></div></div><div class="soundbar"><button id="sound" type="button" aria-pressed="false">Music off</button><div class="control"><label for="volume">Volume <output id="volume-value">35%</output></label><input id="volume" type="range" min="0" max="100" value="35"></div><span id="audio-status" role="status">Exploring The Universe</span></div></section>
-<div id="cosmic-corridor-backdrop" aria-hidden="true"></div><section id="cygnus" class="qt-dark-zone" aria-labelledby="cy-title">
+<div id="cosmic-corridor-backdrop" aria-hidden="true"></div><section id="rosette" class="qt-dark-zone" aria-labelledby="ros-title">
+<style>
+#rosette{position:relative;z-index:1;background:#08090b;color:#faf3e9;padding:clamp(54px,7vw,110px) 5vw 36px;font:16px/1.55 Arial,sans-serif;scroll-margin-top:55px}
+#rosette *{box-sizing:border-box}
+#rosette [hidden]{display:none!important}
+#rosette .ros-inner{margin:auto;max-width:1320px}
+#rosette small{font:12px/1.6 monospace;letter-spacing:.13em;color:#e4b587;text-transform:uppercase}
+#rosette h2{color:inherit;text-align:left;font:400 clamp(36px,4.6vw,72px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:10px 0}
+#rosette .ros-head,#rosette .ros-tools,#rosette .ros-note{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#rosette .ros-head{margin-bottom:20px}
+#rosette .ros-tools{gap:7px;justify-content:flex-start}
+#rosette button,#rosette .ros-open{background:none;color:#ede6dc;cursor:pointer;border:1px solid #ffffff38;border-radius:26px;padding:10px 15px;min-height:44px;font:14px Arial,sans-serif;letter-spacing:normal;text-transform:none;text-decoration:none;display:inline-flex;align-items:center;gap:9px}
+#rosette button:hover,#rosette .ros-open:hover{border-color:#e4b587}
+#rosette button[aria-pressed=true]{color:#ffdaa9;background:#edb17017;border-color:#dfa968}
+#rosette button:before{content:'';width:10px;height:10px;border-radius:50%;background:#df9a39}
+#rosette button:nth-child(2):before{background:#ff632d}
+#rosette button:nth-child(3):before{background:linear-gradient(120deg,#5ed7f2 45%,#ffb04c 55%)}
+#rosette button:last-child:before{display:none}
+#rosette .ros-view{position:relative;overflow:hidden;border-radius:8px;aspect-ratio:6248/4176;background:#0e0e10;isolation:isolate}
+#rosette .ros-view img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;pointer-events:none}
+#rosette .ros-line{position:absolute;top:0;bottom:0;left:var(--x);width:2px;background:#fff9e9;box-shadow:0 0 5px #0008;pointer-events:none}
+#rosette .ros-line:after{content:'↔';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font:22px/42px Arial;text-align:center;width:42px;border-radius:50%;background:#12100dd9;border:1px solid #fff9e9;color:white}
+#rosette input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#rosette .ros-view:focus-within{outline:2px solid #ffce96;outline-offset:3px}
+#rosette .ros-note{margin-top:16px}
+#rosette .ros-note p{font:400 clamp(18px,1.7vw,25px)/1.4 Georgia,serif;margin:0;max-width:75%;color:#f4dfc4}
+#rosette .ros-info{border-top:1px solid #ffffff26;margin-top:22px;padding-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px 5%;font-size:14px;color:#c5bdb4}
+#rosette .ros-info a{color:#edbd86;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){#rosette .ros-info{grid-template-columns:1fr}#rosette .ros-note p{max-width:100%}#rosette .ros-tools{display:grid;grid-template-columns:1fr 1fr;width:100%}#rosette button{justify-content:center;padding:8px 4px;font-size:13px}}
+</style>
+<div class="ros-inner">
+<div class="ros-head"><div><small>Rosette Nebula · NGC 2237 &nbsp; / &nbsp; Monoceros &nbsp; · &nbsp; 27.12.2026</small><h2 id="ros-title">The Celestial Rose</h2></div>
+<div class="ros-tools"><button type="button">Quattro</button><button type="button">Quattro + SII</button><button type="button">70% blend</button><button type="button">↔ Compare</button></div></div>
+<div class="ros-view" style="--x:50%">
+<img src="assets/gallery/rosette/gold-2048.webp" srcset="assets/gallery/rosette/gold-960.webp 960w, assets/gallery/rosette/gold-2048.webp 2048w" sizes="(max-width:1467px) 90vw,1320px" alt="NGC 2237 · gold" loading="lazy" decoding="async" >
+<img src="assets/gallery/rosette/sulfur-2048.webp" srcset="assets/gallery/rosette/sulfur-960.webp 960w, assets/gallery/rosette/sulfur-2048.webp 2048w" sizes="(max-width:1467px) 90vw,1320px" alt="NGC 2237 · sulfur" loading="lazy" decoding="async" hidden>
+<img src="assets/gallery/rosette/rose-2048.webp" srcset="assets/gallery/rosette/rose-960.webp 960w, assets/gallery/rosette/rose-2048.webp 2048w" sizes="(max-width:1467px) 90vw,1320px" alt="NGC 2237 · rose" loading="lazy" decoding="async" hidden>
+<div class="ros-line" hidden></div><input hidden type="range" min="0" max="100" value="50" aria-label="Compare">
+</div>
+<div class="ros-note"><p aria-live="polite"></p><a class="ros-open" href="assets/gallery/rosette/gold-6248.webp" target="_blank" rel="noopener">6248 × 4176 ↗</a></div>
+<div class="ros-info"><div><small>I. Urazov &nbsp; / &nbsp; 10 × 300 s · 50 min</small><br>Backyard Universe Carbon Quattro 150P · ZWO ASI2600MC Pro<br>Askar Colour Magic D1 · Hα + OIII · Siril, SETI Astro Suite Pro, Affinity</div>
+<div><small>Hα · OIII · SII &nbsp; / &nbsp; <a href="https://deep-space-astronomy.ch/en/la-rosette-en-sho-lien-pour-telecharger-les-brutes/" target="_blank" rel="noopener">Carlos Burkhalter ↗</a></small><br><span></span></div></div>
+</div>
+<script>
+(()=>{
+const root=document.getElementById('rosette'),q=s=>root.querySelector(s),buttons=[...root.querySelectorAll('button')],imgs=[...root.querySelectorAll('img')],range=q('input'),view=q('.ros-view');
+const copy={
+en:['The Celestial Rose','70% blend','Compare','The Golden Rosette. My Quattro data alone, in hydrogen and oxygen.','I added Carlos Burkhalter’s sulfur layer to my Hα and OIII.','Blue and gold. Each Hα and OIII layer combines 30% of my data with 70% of Carlos Burkhalter’s.','Drag to compare','My stars appear in all three edits. The second and third use Carlos Burkhalter’s SII. The third also includes his Hα and OIII.'],
+nl:['De hemelse roos','70% mix','Vergelijk','De gouden Rozetnevel. Alleen mijn Quattro-opnamen in waterstof en zuurstof.','Ik voegde de zwavellaag van Carlos Burkhalter toe aan mijn Hα en OIII.','Blauw en goud. Hα en OIII bestaan elk voor 30% uit mijn data en voor 70% uit die van Carlos Burkhalter.','Sleep om te vergelijken','Alle drie tonen mijn sterren. De tweede en derde versie gebruiken SII van Carlos Burkhalter, de derde ook zijn Hα en OIII.'],
+ru:['Небесная роза','Смесь 70%','Сравнить','Золотая Розетка. Только мои снимки водорода и кислорода на Quattro.','К своим Hα и OIII я добавил слой серы Карлоса Буркхальтера.','Синий и золотой. В каждом канале Hα и OIII доля моих данных составляет 30%, а данных Карлоса Буркхальтера — 70%.','Перетащите для сравнения','Звёзды во всех версиях мои. Во второй и третьей я использовал SII Карлоса Буркхальтера, а в третьей также его Hα и OIII.'],
+uz:['Samoviy atirgul','70% aralashma','Solishtirish','Oltin atirgul. Faqat Quattro bilan olingan vodorod va kislorod tasvirlarim.','Hα va OIII tasvirlarimga Carlos Burkhalterning SII qatlamini qo‘shdim.','Moviy va oltin. Hα va OIII kanallarining har birida mening ulushim 30%, Carlos Burkhalterniki 70%.','Solishtirish uchun suring','Uchala tasvirda ham yulduzlarni o‘zim suratga olganman. Ikkinchi va uchinchi tasvirda Carlos Burkhalterning SII, uchinchisida esa Hα va OIII ma’lumotlari ham bor.'],
+'kaa-Latn':['Aspandaǵı gúl','70% aralaspa','Salıstırıw','Altın gúl. Tek Quattro menen túsirgen vodorod hám kislorod súwretlerim.','Hα hám OIII súwretlerime Carlos Burkhalterdiń SII qatlamın qostım.','Kók hám altın. Hα hám OIII kanallarınıń hár birinde 30% meniń, 70% Carlos Burkhalterdiń maǵlıwmatları.','Salıstırıw ushın jıljıtıń','Úsh súwrette de juldızlardı ózim túsirdim. Ekinshi hám úshinshi súwrette Carlos Burkhalterdiń SII, úshinshisinde Hα hám OIII maǵlıwmatları da bar.'],
+'kaa-Cyrl':['Аспандағы гүл','70% араласпа','Салыстырыў','Алтын гүл. Тек Quattro менен түсирген водород ҳәм кислород сүўретлерим.','Hα ҳәм OIII сүўретлериме Carlos Burkhalterдиң SII қатламын қостым.','Көк ҳәм алтын. Hα ҳәм OIII каналларының ҳәр биринде 30% мениң, 70% Carlos Burkhalterдиң мағлыўматлары.','Салыстырыў ушын жылжытың','Үш сүўретте де жулдызларды өзим түсирдим. Екинши ҳәм үшинши сүўретте Carlos Burkhalterдиң SII, үшиншисинде Hα ҳәм OIII мағлыўматлары да бар.']
+};
+let selected=0,compare=false;
+function split(){view.style.setProperty('--x',range.value+'%');imgs[0].style.clipPath=compare?'inset(0 '+(100-range.value)+'% 0 0)':'none'}
+function show(){
+const t=copy[document.getElementById('site-language')?.value||document.documentElement.lang]||copy.en;
+const right=selected||2;
+q('h2').textContent=t[0];buttons[2].textContent=t[1];buttons[3].textContent='↔ '+t[2];
+buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===(compare?3:selected))));
+imgs.forEach((im,i)=>{im.hidden=compare?i!==0&&i!==right:i!==selected;im.alt='NGC 2237 · '+buttons[i].textContent});
+imgs[0].style.zIndex=compare?'1':'0';range.style.zIndex='3';q('.ros-line').style.zIndex='2';
+q('.ros-line').hidden=range.hidden=!compare;
+range.setAttribute('aria-label',t[6]+' · Quattro / '+buttons[right].textContent);
+q('p').textContent=compare?'Quattro   ↔   '+buttons[right].textContent+' · '+t[6]:t[selected+3];
+q('.ros-info span').textContent=t[7];q('.ros-open').hidden=compare;
+q('.ros-open').href='assets/gallery/rosette/'+['gold','sulfur','rose'][selected]+'-6248.webp';split()
+}
+buttons.forEach((b,i)=>b.onclick=()=>{if(i===3){compare=!compare;range.value=50}else{selected=i;compare=false}show()});
+range.oninput=split;document.addEventListener('change',e=>{if(e.target.id==='site-language')show()});
+new MutationObserver(show).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+window.addEventListener('load',show);show()
+})();
+</script>
+</section>
+<section id="cygnus" class="qt-dark-zone" aria-labelledby="cy-title">
 <div class="cy-wrap">
 <div class="cy-nav"><button type="button" aria-pressed="true"><img src="assets/gallery/NGC7000_Stars.webp" alt="" loading="lazy"><span>NGC 7000</span></button><button type="button" aria-pressed="false"><img src="assets/gallery/cygnus-loop-gold.webp" alt="" loading="lazy"><span>Cygnus Loop</span></button><button type="button" aria-pressed="false"><img src="assets/gallery/sadr-region.webp" alt="" loading="lazy"><span>Sadr</span></button></div>
 <div class="cy-head"><div><small></small><h2 id="cy-title" aria-live="polite"></h2></div><a target="_blank" rel="noopener">↗</a></div>
